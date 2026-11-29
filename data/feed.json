@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:45:15+01:00",
+  "generated_at": "2026-11-29T04:19:10+01:00",
   "items": [
     {
       "id": "5e81ed0e4de642ce70",
@@ -11,7 +11,7 @@
       "source": "La Razón",
       "title": "Navaluenga (Ávila), afectada por el incendio de julio, reparte El Millón del Euromillones",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSzhGaGo5Z29peGpMbnplUGJUX2RkSDR0WWFvU05yUXh5a0lqcTZFaXBCTVR6aXpxLXppbFFLRjR6TjBCa3lJN2ctaktpWU4zU042ZXFBS2ZtbTdfb1V6YUtUakZocEpWSTFRUjQ1VmlJb24xODdtcXNadTdaWDFiYldtTm01OGdOb3BCeUFTY2l4WV9xY2F5QXViemRWbkhGMVQ0bEM5MVJLbUZPc0RPdzdCUFZvc3dRT1BVeGh3SVZUMy1BRG5FSXJpV3RzMEFzek9FTVc5QWx1Mk90b2fSAfIBQVVfeXFMUFFGamU4SWgtWGZCckg1Ri1hNVpZMkltcTZNcmU0X0Jwa1h6aG5qVkJJUGdwWWFJWG83LVAtN1d6XzBISG9ONzJnR05aR2NPbkg2VGZsOEc4MWRSV0I1MzRua0dDUXQ2SVpSQjBabWtnR2pkOGtyNXJzSHgwWTczR2RHYjI2Mk0tSUk0TE1tM3N3WW5kUEdsM21PdGRTbUlsWnZUSDFSNy1TWDN0S2ZNLTRrNnNZdUo3SmdSbHRYbU5wR2NXaVJYMm9NUmhkc2pQRDZQbjRiM1RxWnNTMjVPeWpqdlQ2aGtLVGU0STV2SVdZZkE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUUZqZThJaC1YZkJySDVGLWE1WlkySW1xNk1yZTRfQnBrWHpobmpWQklQZ3BZYUlYbzctUC03V3pfMEhIb043MmdHTlpHY09uSDZUZmw4RzgxZFJXQjUzNG5rR0NRdDZJWlJCMFpta2dHamQ4a3I1cnNIeDBZNzNHZEdiMjYyTS1JSTRMTW0zc3dZbmRQR2wzbU90ZFNtSWxadlRIMVI3LVNYM3RLZk0tNGs2c1l1SjdKZ1JsdFhtTnBHY1dpUlgyb01SaGRzalBENlBuNGIzVHFac1MyNU95amp2VDZoa0tUZTRJNXZJV1lmQdIB8gFBVV95cUxQUUZqZThJaC1YZkJySDVGLWE1WlkySW1xNk1yZTRfQnBrWHpobmpWQklQZ3BZYUlYbzctUC03V3pfMEhIb043MmdHTlpHY09uSDZUZmw4RzgxZFJXQjUzNG5rR0NRdDZJWlJCMFpta2dHamQ4a3I1cnNIeDBZNzNHZEdiMjYyTS1JSTRMTW0zc3dZbmRQR2wzbU90ZFNtSWxadlRIMVI3LVNYM3RLZk0tNGs2c1l1SjdKZ1JsdFhtTnBHY1dpUlgyb01SaGRzalBENlBuNGIzVHFac1MyNU95amp2VDZoa0tUZTRJNXZJV1lmQQ?oc=5"
     },
     {
       "id": "416efd3f4dbfd33f24",
@@ -133,13 +133,13 @@
     }
   ],
   "checks": {
-    "official": {
-      "ok": false,
-      "error": "RuntimeError"
-    },
     "google_news": {
       "ok": true,
       "items": 2
+    },
+    "official": {
+      "ok": false,
+      "error": "RuntimeError"
     },
     "direct_media": {
       "ok": true,
