@@ -1,29 +1,41 @@
 {
-  "generated_at": "2026-11-29T04:19:10+01:00",
+  "generated_at": "2026-11-29T13:13:38+01:00",
   "items": [
     {
-      "id": "5e81ed0e4de642ce70",
+      "id": "6823264c0ce46d2383",
       "type": "news",
       "severity": "info",
-      "province": "Ávila",
-      "town": "Navaluenga",
-      "published": "2026-11-28T11:45:14+01:00",
-      "source": "La Razón",
-      "title": "Navaluenga (Ávila), afectada por el incendio de julio, reparte El Millón del Euromillones",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUUZqZThJaC1YZkJySDVGLWE1WlkySW1xNk1yZTRfQnBrWHpobmpWQklQZ3BZYUlYbzctUC03V3pfMEhIb043MmdHTlpHY09uSDZUZmw4RzgxZFJXQjUzNG5rR0NRdDZJWlJCMFpta2dHamQ4a3I1cnNIeDBZNzNHZEdiMjYyTS1JSTRMTW0zc3dZbmRQR2wzbU90ZFNtSWxadlRIMVI3LVNYM3RLZk0tNGs2c1l1SjdKZ1JsdFhtTnBHY1dpUlgyb01SaGRzalBENlBuNGIzVHFac1MyNU95amp2VDZoa0tUZTRJNXZJV1lmQdIB8gFBVV95cUxQUUZqZThJaC1YZkJySDVGLWE1WlkySW1xNk1yZTRfQnBrWHpobmpWQklQZ3BZYUlYbzctUC03V3pfMEhIb043MmdHTlpHY09uSDZUZmw4RzgxZFJXQjUzNG5rR0NRdDZJWlJCMFpta2dHamQ4a3I1cnNIeDBZNzNHZEdiMjYyTS1JSTRMTW0zc3dZbmRQR2wzbU90ZFNtSWxadlRIMVI3LVNYM3RLZk0tNGs2c1l1SjdKZ1JsdFhtTnBHY1dpUlgyb01SaGRzalBENlBuNGIzVHFac1MyNU95amp2VDZoa0tUZTRJNXZJV1lmQQ?oc=5"
+      "province": "Toledo",
+      "town": "Provincia de Toledo",
+      "published": "2026-11-29T12:30:38+01:00",
+      "source": "Europa Press",
+      "title": "Extinguido el incendio declarado en una nave de gestión de residuos de Ontígola (Toledo)",
+      "summary": "El incendio que se ha producido en el interior de una nave de gestión de residuos de la localidad...",
+      "url": "https://www.europapress.es/castilla-lamancha/noticia-extinguido-incendio-declarado-nave-gestion-residuos-ontigola-toledo-20261129123038.html"
     },
     {
-      "id": "416efd3f4dbfd33f24",
+      "id": "8f0c1aeb9fa854f138",
       "type": "news",
       "severity": "info",
       "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-11-28T05:00:00+01:00",
+      "town": "Burgohondo",
+      "published": "2026-11-29T05:00:00+01:00",
       "source": "Diario de Ávila",
-      "title": "Piden a los ayuntamientos una lista de afectados por el fuego",
+      "title": "Navaluenga y Burgohondo sacan músculo frente al fuego",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUTVSaENJZmhOQy1ZdTBJNHoxSWJzQVhERjN3azRfRldpWlJrYkctQ3huUFd4Um1QNWFrcWZvZ0wwMFdlaFRkYVVmZGNHQldyZGJnRkh4UGs1OUU2RHc2czZTV1FlUG01RWg0bFV0OHktenVPMXNERGN4M2tpaEhsa0E4MkRYT2dUUjB6bU1tNnNEM1BFaVc4b25YNXl2OC1ZWVU4VGxBbkR6c3FSNlZnZ1BQT3ZXdG90d1FPVm1aMWViMnZaMncyRzV6dVpEUVptV05mOWVrUEw0UQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFM3NVNOM0w3QTUzelRfdDBBQ2pnZnUzVEN4OTExX1lYOU5ZNFFLWi1ybWNOLVhPT1hzZUFnRVo0ckxMXy1WOXZpTXZjdWxLYXNXODNjdmltelpLRy1IdUJTSkpuV1A5Ry1US2lHMURWRXVWbFU1Q2pIdDZWWkdKb2ZBd2xXR2FRdnFRMDJmQjFydEFNUU5ka1l2djFZSzBwZll5WDI1ZjNwOU95enItTEFTcmZkU1hZS3RPSzNJS3VsaUE1UFFxc2lZMnVBb2s?oc=5"
+    },
+    {
+      "id": "9a29f8882ac3e6dd91",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Burgohondo",
+      "published": "2026-11-29T05:00:00+01:00",
+      "source": "Diario de Ávila",
+      "title": "«El fuego ni se nota. Burgohondo fue el pueblo menos afectado»",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMWNfZktMZFB3eEpyWndhRm5ZMlhIakVqQ2xtQVFZbE9zSzh1WGptcTA2LU1lQmgxOUstYVNLZzV3cks4cUtFb3Z6RXhYMTZ5RXYzb255WHprY3RPMUEzZTlHWFRUOHRtNUQyajVYa2pZbzBzTXJ0LThlWkJtS2xzWEp5OXJrVURSUkNwdzRFMXVXLUNVejR4WGhuMngyb3dKRXp3ZmgtNjNpNkh2cU5Rendlb3RLT2JEWDJCeUd5QzJYNV8wU212WVVMb0NEN0pzYzlLZWJPRQ?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -133,17 +145,17 @@
     }
   ],
   "checks": {
-    "google_news": {
-      "ok": true,
-      "items": 2
-    },
     "official": {
       "ok": false,
       "error": "RuntimeError"
     },
+    "google_news": {
+      "ok": true,
+      "items": 2
+    },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
