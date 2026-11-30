@@ -1,42 +1,6 @@
 {
-  "generated_at": "2026-11-30T03:11:45+01:00",
+  "generated_at": "2026-11-30T12:36:50+01:00",
   "items": [
-    {
-      "id": "587eb045ff5c71e097",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-11-30T01:09:53+01:00",
-      "source": "Telemadrid",
-      "title": "El PP aumenta su fuerza en Madrid y alcanza los 17 escaños en las elecciones del 29N",
-      "summary": "Los populares refuerzan su liderazgo en la región, mientras Vox alcanza los seis diputados y el PSOE se mantiene en 10",
-      "url": "https://www.telemadrid.es/elecciones/generales/2026/pp-aumenta-fuerza-madrid-sube-17-escanos_1_2847045.html"
-    },
-    {
-      "id": "8f0c1aeb9fa854f138",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Burgohondo",
-      "published": "2026-11-29T05:00:00+01:00",
-      "source": "Diario de Ávila",
-      "title": "Navaluenga y Burgohondo sacan músculo frente al fuego",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFM3NVNOM0w3QTUzelRfdDBBQ2pnZnUzVEN4OTExX1lYOU5ZNFFLWi1ybWNOLVhPT1hzZUFnRVo0ckxMXy1WOXZpTXZjdWxLYXNXODNjdmltelpLRy1IdUJTSkpuV1A5Ry1US2lHMURWRXVWbFU1Q2pIdDZWWkdKb2ZBd2xXR2FRdnFRMDJmQjFydEFNUU5ka1l2djFZSzBwZll5WDI1ZjNwOU95enItTEFTcmZkU1hZS3RPSzNJS3VsaUE1UFFxc2lZMnVBb2s?oc=5"
-    },
-    {
-      "id": "9a29f8882ac3e6dd91",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Burgohondo",
-      "published": "2026-11-29T05:00:00+01:00",
-      "source": "Diario de Ávila",
-      "title": "«El fuego ni se nota. Burgohondo fue el pueblo menos afectado»",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMWNfZktMZFB3eEpyWndhRm5ZMlhIakVqQ2xtQVFZbE9zSzh1WGptcTA2LU1lQmgxOUstYVNLZzV3cks4cUtFb3Z6RXhYMTZ5RXYzb255WHprY3RPMUEzZTlHWFRUOHRtNUQyajVYa2pZbzBzTXJ0LThlWkJtS2xzWEp5OXJrVURSUkNwdzRFMXVXLUNVejR4WGhuMngyb3dKRXp3ZmgtNjNpNkh2cU5Rendlb3RLT2JEWDJCeUd5QzJYNV8wU212WVVMb0NEN0pzYzlLZWJPRQ?oc=5"
-    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -151,11 +115,11 @@
     },
     "google_news": {
       "ok": true,
-      "items": 2
+      "items": 0
     },
     "direct_media": {
       "ok": true,
-      "items": 1
+      "items": 0
     }
   },
   "refresh_seconds": 300
