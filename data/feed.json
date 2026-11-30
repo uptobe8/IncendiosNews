@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29T21:37:09+01:00",
+  "generated_at": "2026-11-30T03:11:45+01:00",
   "items": [
     {
-      "id": "6823264c0ce46d2383",
+      "id": "587eb045ff5c71e097",
       "type": "news",
       "severity": "info",
-      "province": "Toledo",
-      "town": "Provincia de Toledo",
-      "published": "2026-11-29T12:30:38+01:00",
-      "source": "Europa Press",
-      "title": "Extinguido el incendio declarado en una nave de gestión de residuos de Ontígola (Toledo)",
-      "summary": "El incendio que se ha producido en el interior de una nave de gestión de residuos de la localidad...",
-      "url": "https://www.europapress.es/castilla-lamancha/noticia-extinguido-incendio-declarado-nave-gestion-residuos-ontigola-toledo-20261129123038.html"
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-11-30T01:09:53+01:00",
+      "source": "Telemadrid",
+      "title": "El PP aumenta su fuerza en Madrid y alcanza los 17 escaños en las elecciones del 29N",
+      "summary": "Los populares refuerzan su liderazgo en la región, mientras Vox alcanza los seis diputados y el PSOE se mantiene en 10",
+      "url": "https://www.telemadrid.es/elecciones/generales/2026/pp-aumenta-fuerza-madrid-sube-17-escanos_1_2847045.html"
     },
     {
       "id": "8f0c1aeb9fa854f138",
