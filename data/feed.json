@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-11-30T12:36:50+01:00",
+  "generated_at": "2026-12-01T01:20:16+01:00",
   "items": [
+    {
+      "id": "da21322534ebf34195",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-11-30T20:55:37+01:00",
+      "source": "Telemadrid",
+      "title": "El Canal de Isabel II recorre 175 años de historia en un documental sobre el agua en Madrid",
+      "summary": "La producción repasa los principales hitos de la infraestructura y su papel en el crecimiento de la región",
+      "url": "https://www.telemadrid.es/programas/madrid-directo/canal-isabel-ii-recorre-175_1_2849936.html"
+    },
+    {
+      "id": "042544e78f654d62a5",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Burgohondo",
+      "published": "2026-11-30T16:30:19+01:00",
+      "source": "La Razón",
+      "title": "29N: Apoyo casi unánime para el PP en la zona cero del gran incendio de Burgohondo (Ávila)",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONUhfTU52dW9UdXlBZXlGQ0h2R2xQMkFQYkhzUjkzTnJCSnhJYlhfS2dIeW5naHZkT244WktRazlYaWpOZUdiWTRkZTdOSjg5XzFCcHRlWVlPZGJTV2VYMW5EaV9Qem1Dd2ZfbDBkWWNoSnlVSU1QY2huOUNfRXFBemkxSVdUTnFFb0lzbDZpSWlTRE5mckVlbFBySHR5b1FxU0ZNeU9ib3htN21JZXZNODUxY2I5YjcwT0pnUHNiaGR3eDJEcmc2dHFRYVl6amZCWVlVbkJkd9IB6wFBVV95cUxPYUpPQ2xWeTlDaXV2SmYtdThQSHd4bHUtNHlnSzdSVHg2R21YcndzcktLeGo5SFlhYk1oMHh5SHBxcEJ2VzJFZVZDOENpdmpfWWNoN0kxT2lQcDlKZ2l5R1lyd2dud3Y4Wi02YUhCMFZSLUpSUFdRTnQzQ184TUc3Y2FUb0c2cnRCZVFQTmZQSWtEY0FUM2UyQ25TV1dsUENBcTZQNkhGbWZ0bEFnMjM5MURHZTJvZWUycWQyb0xBWjhTSkZSUnp0VDdQemZYNndSQ2Q5bHFvbkRZOUxDaTJwRXp6R3kyVnowaFNF?oc=5"
+    },
+    {
+      "id": "30db7fcb5d35f32ff3",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-11-30T13:33:51+01:00",
+      "source": "Europa Press",
+      "title": "La Comunidad se prepara para el invierno con 6.400 efectivos y especial atención a la Sierra Oeste tras el incendio",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN2lYN2ljY3o3VnVsVF92MjRhdEZ5VU5wbGlDSF9wS1haWmJuQi1jcGloZVV6enotNEd1SmpxT1kyeUxMRkppQWFqcm14bjJrb2h1TFpKWmhTV2hDSDQ5M2Y4TUdRSDhnc0x6a1hrdGZLcEt6cUlBVjlsT0RjWF82TjdxZ1RpOTBRMmNnYkhLOE1xWl9hY3hLVzhfdGZHX1ZfdWhsWHpxQ3NOSTRhbnBJbnRTeFh4X1lEN2l5YU42VWVTVDdRQnN5cTNMVk1SelhWdUE1UHM4UEJSMU0?oc=5"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -115,11 +151,11 @@
     },
     "google_news": {
       "ok": true,
-      "items": 0
+      "items": 2
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 2
     }
   },
   "refresh_seconds": 300
