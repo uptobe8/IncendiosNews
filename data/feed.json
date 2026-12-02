@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-01T17:17:49+01:00",
+  "generated_at": "2026-12-02T14:58:13+01:00",
   "items": [
+    {
+      "id": "654763b9a81aac5cd5",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-02T11:52:30+01:00",
+      "source": "Madrid Actual",
+      "title": "Plan de vialidad invernal Madrid: nevadas, cadenas y DGT",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc0wwc0gxNlNSNDZUNVNNcWNZbURPVEtJZTBicWhwZXpOZ1Y0VTRWR282em44dTB3LVBPVEFQYlBtWFZQMnhSM3E1eW5YVlUwa1NfTFFkTmVTX3lJT2tVM09JRXYzTzQ0dF8tOUc0TzdnSjdwdnhqdGIydlhlSW9qb3Ryd0JZQTVzWG5PeU10Z1VPRXMwOXhMQWtFeWRmdGxFM19qSjEyc09xU3liUU44Z2tDWkhZOUpvcnI3SGJXNmtEYjN2SW51OG5iUDJfdFZZNjdZcWR2cUNuOExVTHkxbnFPRldNNWdJ?oc=5"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -115,7 +127,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "direct_media": {
       "ok": true,
