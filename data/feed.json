@@ -1,17 +1,53 @@
 {
-  "generated_at": "2026-12-02T14:58:13+01:00",
+  "generated_at": "2026-12-03T17:24:10+01:00",
   "items": [
     {
-      "id": "654763b9a81aac5cd5",
+      "id": "f4ff96d1626f2ac878",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-03T16:57:31+01:00",
+      "source": "Tribuna de Ávila",
+      "title": "Un banco de proyectos para reactivar la economía de las comarcas afectadas por el fuego",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaVhjbXAyU2E2ZXNteXlfWlNYR01aLWVtSGJzMWlLQ0ZVWDhZZWV5QVdDZm5xWks0cDZxVjIyNDRxd3VnQXBRRVk2STBRNzZJQ3gwWlBmNWZ1cHI2V1BGdEtocFNDY1gzN0docW1EYlNtTElTZzVaV0I1cEdpbzA0dmVNRkRLdXM1U242VTBfMEwxWDh6cHlTcDhiSWZUQ1dieTBDMHBWaW40V3JSNnZYV2VheVM5UlA4VzhoQ015YXR6Q1FLVzJxWGx3Umk?oc=5"
+    },
+    {
+      "id": "cec49f26c68a0fdb09",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Burgohondo",
+      "published": "2026-12-03T14:49:00+01:00",
+      "source": "Tribuna de Ávila",
+      "title": "Inyección de 1,5 millones de euros para restaurar los montes afectados por el incendio de Burgohondo",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV0lhckVtV012TGNnUlJBZVR1MlZoekgyTTNWdml1Q3VsdTE4N3N0MkRYS2txWVZuQUdiQ21jQWIyN3hYOWotRnVPSjQzemtkRmJ4MFVpUUJaTFJqdW1zMmhPbGhHSlpCZHF4MVZmN3JDc1RoWlFoOWtjaGJ5SVZ1ekRWRHpoek80RklHRWV3bC1zbWlFSzVUbVU1V0ZlSG9ZcVEtQWctMUwtblEzS0V5SUV4V3lHcVp6djF3U1M4MWxCV2RoYjN5eHgtTTNnVmYtUlRhNDU3Ukp1QkRFdnc?oc=5"
+    },
+    {
+      "id": "278264ab6084025dd3",
       "type": "news",
       "severity": "info",
       "province": "Madrid",
       "town": "Comunidad de Madrid",
-      "published": "2026-12-02T11:52:30+01:00",
-      "source": "Madrid Actual",
-      "title": "Plan de vialidad invernal Madrid: nevadas, cadenas y DGT",
+      "published": "2026-12-02T18:54:00+01:00",
+      "source": "Telemadrid",
+      "title": "Nuevas ayudas para recuperar las zonas afectadas por los incendios de la Sierra Oeste",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc0wwc0gxNlNSNDZUNVNNcWNZbURPVEtJZTBicWhwZXpOZ1Y0VTRWR282em44dTB3LVBPVEFQYlBtWFZQMnhSM3E1eW5YVlUwa1NfTFFkTmVTX3lJT2tVM09JRXYzTzQ0dF8tOUc0TzdnSjdwdnhqdGIydlhlSW9qb3Ryd0JZQTVzWG5PeU10Z1VPRXMwOXhMQWtFeWRmdGxFM19qSjEyc09xU3liUU44Z2tDWkhZOUpvcnI3SGJXNmtEYjN2SW51OG5iUDJfdFZZNjdZcWR2cUNuOExVTHkxbnFPRldNNWdJ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZVIwMHNzYjlhTVJkcGVqdkN0WUs3NGctSE9GSDVJdDFTaHZlZDQtV1gzdmhkR1U0bU53NWdoWlY1Q1BKYXEyYTMyWXM2N1p3bWVTZzllMkQ2NG5aY1A0ZDRNTkhmSV91ZTA1enYtMnQ4dk1vMk42bnNrdktkTXgzdlplS1hTbWxPY1A1YUM4Qng1dEZwTy1YZDNyUjF2U1o2NXfSAaIBQVVfeXFMT2VSMDBzc2I5YU1SZHBlanZDdFlLNzRnLUhPRkg1SXQxU2h2ZWQ0LVdYM3ZoZEdVNG1OdzVnaFpWNUNQSmFxMmEzMllzNjdad21lU2c5ZTJENjRuWmNQNGQ0TU5IZklfdWUwNXp2LTJ0OHZNbzJONm5za3ZLZE14M3ZaZUtYU21sT2NQNWFDOEJ4NXRGcE8tWGQzclIxdlNaNjV3?oc=5"
+    },
+    {
+      "id": "6fd15f6c3a5739deea",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-02T18:48:00+01:00",
+      "source": "Tribuna de Ávila",
+      "title": "Trágico incendio con cuatro fallecidos y 13 heridos en una vivienda en Sant Boi de Llobregat",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2RLcGhUV0FqWDBIRklScXBLdHRoRXB6TkhFNGJNWEY4QlBaSmFfNDlYaFM2cnl3ZXhSeFUwQU5MTGFWdEJOaXotYXY3VEdOOE5lVU1fTnBaemFYLS1HTXZmbVdEcWFtTkJlWGI1UzQwNXFtRjYyMWxJbWNHV2ZTRm8yNEJ1RHJxWTJra3NlX1Q3MlNtZmFGWk0xQmxhc3FvR3ZLRnFHNkxkUlBTQllvdGNZYlZmX19XVWh5WXpoMzVudHhPSWV6eGl5TXhYZzVVaDVV?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -127,7 +163,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 1
+      "items": 4
     },
     "direct_media": {
       "ok": true,
