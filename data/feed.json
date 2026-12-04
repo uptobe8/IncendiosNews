@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-03T17:24:10+01:00",
+  "generated_at": "2026-12-04T09:58:00+01:00",
   "items": [
+    {
+      "id": "c9692948d80717f4f7",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-03T17:46:44+01:00",
+      "source": "Diario de Ávila",
+      "title": "Tres cuadrillas más en el Tiétar para luchar contra incendios",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdk9aUjAzY2pMakhOSDhPM0paS1JkNzZ0bnR5NXlXY0hVckdWaExUVGxacmVuOVNsMnNDSXJZOGdqVVFOTUE2d05udzkySVBxYjBFbzNleVhqSndRRXNtWnRpaHlZaWlPeExJa2VGaUlBZ0VsNjVaeU9GNndFWWxIaHdxSmh4am9BMzhMSVVxQUhlVWFfLVBqbVpwUEVGZFlWdjRDRjl0VTdpQUR6LU1uTnI5VzhjMUV2a2FFSVYyeExqOHdBd3cwRFh5YzlsOEhfa2tBS2xWUk13QQ?oc=5"
+    },
     {
       "id": "f4ff96d1626f2ac878",
       "type": "news",
@@ -24,30 +36,6 @@
       "title": "Inyección de 1,5 millones de euros para restaurar los montes afectados por el incendio de Burgohondo",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV0lhckVtV012TGNnUlJBZVR1MlZoekgyTTNWdml1Q3VsdTE4N3N0MkRYS2txWVZuQUdiQ21jQWIyN3hYOWotRnVPSjQzemtkRmJ4MFVpUUJaTFJqdW1zMmhPbGhHSlpCZHF4MVZmN3JDc1RoWlFoOWtjaGJ5SVZ1ekRWRHpoek80RklHRWV3bC1zbWlFSzVUbVU1V0ZlSG9ZcVEtQWctMUwtblEzS0V5SUV4V3lHcVp6djF3U1M4MWxCV2RoYjN5eHgtTTNnVmYtUlRhNDU3Ukp1QkRFdnc?oc=5"
-    },
-    {
-      "id": "278264ab6084025dd3",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-02T18:54:00+01:00",
-      "source": "Telemadrid",
-      "title": "Nuevas ayudas para recuperar las zonas afectadas por los incendios de la Sierra Oeste",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZVIwMHNzYjlhTVJkcGVqdkN0WUs3NGctSE9GSDVJdDFTaHZlZDQtV1gzdmhkR1U0bU53NWdoWlY1Q1BKYXEyYTMyWXM2N1p3bWVTZzllMkQ2NG5aY1A0ZDRNTkhmSV91ZTA1enYtMnQ4dk1vMk42bnNrdktkTXgzdlplS1hTbWxPY1A1YUM4Qng1dEZwTy1YZDNyUjF2U1o2NXfSAaIBQVVfeXFMT2VSMDBzc2I5YU1SZHBlanZDdFlLNzRnLUhPRkg1SXQxU2h2ZWQ0LVdYM3ZoZEdVNG1OdzVnaFpWNUNQSmFxMmEzMllzNjdad21lU2c5ZTJENjRuWmNQNGQ0TU5IZklfdWUwNXp2LTJ0OHZNbzJONm5za3ZLZE14M3ZaZUtYU21sT2NQNWFDOEJ4NXRGcE8tWGQzclIxdlNaNjV3?oc=5"
-    },
-    {
-      "id": "6fd15f6c3a5739deea",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-12-02T18:48:00+01:00",
-      "source": "Tribuna de Ávila",
-      "title": "Trágico incendio con cuatro fallecidos y 13 heridos en una vivienda en Sant Boi de Llobregat",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ2RLcGhUV0FqWDBIRklScXBLdHRoRXB6TkhFNGJNWEY4QlBaSmFfNDlYaFM2cnl3ZXhSeFUwQU5MTGFWdEJOaXotYXY3VEdOOE5lVU1fTnBaemFYLS1HTXZmbVdEcWFtTkJlWGI1UzQwNXFtRjYyMWxJbWNHV2ZTRm8yNEJ1RHJxWTJra3NlX1Q3MlNtZmFGWk0xQmxhc3FvR3ZLRnFHNkxkUlBTQllvdGNZYlZmX19XVWh5WXpoMzVudHhPSWV6eGl5TXhYZzVVaDVV?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -163,7 +151,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 4
+      "items": 3
     },
     "direct_media": {
       "ok": true,
