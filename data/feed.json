@@ -1,41 +1,17 @@
 {
-  "generated_at": "2026-12-04T09:58:00+01:00",
+  "generated_at": "2026-12-04T18:49:46+01:00",
   "items": [
     {
-      "id": "c9692948d80717f4f7",
+      "id": "36386167effcd01695",
       "type": "news",
       "severity": "info",
       "province": "Ávila",
       "town": "Provincia de Ávila",
-      "published": "2026-12-03T17:46:44+01:00",
-      "source": "Diario de Ávila",
-      "title": "Tres cuadrillas más en el Tiétar para luchar contra incendios",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdk9aUjAzY2pMakhOSDhPM0paS1JkNzZ0bnR5NXlXY0hVckdWaExUVGxacmVuOVNsMnNDSXJZOGdqVVFOTUE2d05udzkySVBxYjBFbzNleVhqSndRRXNtWnRpaHlZaWlPeExJa2VGaUlBZ0VsNjVaeU9GNndFWWxIaHdxSmh4am9BMzhMSVVxQUhlVWFfLVBqbVpwUEVGZFlWdjRDRjl0VTdpQUR6LU1uTnI5VzhjMUV2a2FFSVYyeExqOHdBd3cwRFh5YzlsOEhfa2tBS2xWUk13QQ?oc=5"
-    },
-    {
-      "id": "f4ff96d1626f2ac878",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-12-03T16:57:31+01:00",
+      "published": "2026-12-03T21:28:02+01:00",
       "source": "Tribuna de Ávila",
       "title": "Un banco de proyectos para reactivar la economía de las comarcas afectadas por el fuego",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaVhjbXAyU2E2ZXNteXlfWlNYR01aLWVtSGJzMWlLQ0ZVWDhZZWV5QVdDZm5xWks0cDZxVjIyNDRxd3VnQXBRRVk2STBRNzZJQ3gwWlBmNWZ1cHI2V1BGdEtocFNDY1gzN0docW1EYlNtTElTZzVaV0I1cEdpbzA0dmVNRkRLdXM1U242VTBfMEwxWDh6cHlTcDhiSWZUQ1dieTBDMHBWaW40V3JSNnZYV2VheVM5UlA4VzhoQ015YXR6Q1FLVzJxWGx3Umk?oc=5"
-    },
-    {
-      "id": "cec49f26c68a0fdb09",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Burgohondo",
-      "published": "2026-12-03T14:49:00+01:00",
-      "source": "Tribuna de Ávila",
-      "title": "Inyección de 1,5 millones de euros para restaurar los montes afectados por el incendio de Burgohondo",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV0lhckVtV012TGNnUlJBZVR1MlZoekgyTTNWdml1Q3VsdTE4N3N0MkRYS2txWVZuQUdiQ21jQWIyN3hYOWotRnVPSjQzemtkRmJ4MFVpUUJaTFJqdW1zMmhPbGhHSlpCZHF4MVZmN3JDc1RoWlFoOWtjaGJ5SVZ1ekRWRHpoek80RklHRWV3bC1zbWlFSzVUbVU1V0ZlSG9ZcVEtQWctMUwtblEzS0V5SUV4V3lHcVp6djF3U1M4MWxCV2RoYjN5eHgtTTNnVmYtUlRhNDU3Ukp1QkRFdnc?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -151,7 +127,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 3
+      "items": 1
     },
     "direct_media": {
       "ok": true,
