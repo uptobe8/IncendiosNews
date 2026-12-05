@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-04T18:49:46+01:00",
+  "generated_at": "2026-12-05T01:14:59+01:00",
   "items": [
-    {
-      "id": "36386167effcd01695",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-12-03T21:28:02+01:00",
-      "source": "Tribuna de Ávila",
-      "title": "Un banco de proyectos para reactivar la economía de las comarcas afectadas por el fuego",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaVhjbXAyU2E2ZXNteXlfWlNYR01aLWVtSGJzMWlLQ0ZVWDhZZWV5QVdDZm5xWks0cDZxVjIyNDRxd3VnQXBRRVk2STBRNzZJQ3gwWlBmNWZ1cHI2V1BGdEtocFNDY1gzN0docW1EYlNtTElTZzVaV0I1cEdpbzA0dmVNRkRLdXM1U242VTBfMEwxWDh6cHlTcDhiSWZUQ1dieTBDMHBWaW40V3JSNnZYV2VheVM5UlA4VzhoQ015YXR6Q1FLVzJxWGx3Umk?oc=5"
-    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -121,13 +109,13 @@
     }
   ],
   "checks": {
+    "google_news": {
+      "ok": true,
+      "items": 0
+    },
     "official": {
       "ok": false,
       "error": "RuntimeError"
-    },
-    "google_news": {
-      "ok": true,
-      "items": 1
     },
     "direct_media": {
       "ok": true,
