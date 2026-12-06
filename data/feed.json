@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-06T04:51:13+01:00",
+  "generated_at": "2026-12-06T13:42:44+01:00",
   "items": [
+    {
+      "id": "c07113e6050182f7f3",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-06T07:11:48+01:00",
+      "source": "Europa Press",
+      "title": "Un convenio para impulsar el turismo en Sierra Oeste tras el fuego: un festival, visitas guiadas y eventos especiales",
+      "summary": "La Sierra Oeste se sigue recuperando tras el fuerte incendio que sufrió en el verano con el foco puesto...",
+      "url": "https://www.europapress.es/madrid/noticia-convenio-impulsar-turismo-sierra-oeste-fuego-festival-visitas-guiadas-eventos-especiales-20261206071148.html"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -119,7 +131,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
