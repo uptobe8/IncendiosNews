@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:21:13+01:00",
+  "generated_at": "2026-12-07T12:49:21+01:00",
   "items": [
     {
       "id": "c07113e6050182f7f3",
@@ -10,8 +10,8 @@
       "published": "2026-12-06T07:11:48+01:00",
       "source": "Europa Press",
       "title": "Un convenio para impulsar el turismo en Sierra Oeste tras el fuego: un festival, visitas guiadas y eventos especiales",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVlV2dTh2R2JkdHQ1QmMtYjJZcWlPdlNQUHd3b05pWFhfeDJ5YnBEMHlGbDBfU1JLUDFuQ1pUMlFkdUtwQ3ZvQXlxNUJsY01pbk9yYnA5OEl3MFpnYlc2NDM3bjJDS3duQnFVMWwxSEYxQUlHMGVhajdqV3lBU1lYeWw5UEF4Q0pjaWh4WkEtYkNnWTc4X1FKYlZyemE5OXI2R3A3T1M0cFNDYkV0c3VORm8wd2FfOTF2YXd2cG93Z3FqOE9CazhuSk1RMVA1cGVyMHdkbDZSeDdXNUxnRHJGUzRjMW8?oc=5"
+      "summary": "La Sierra Oeste se sigue recuperando tras el fuerte incendio que sufrió en el verano con el foco puesto...",
+      "url": "https://www.europapress.es/madrid/noticia-convenio-impulsar-turismo-sierra-oeste-fuego-festival-visitas-guiadas-eventos-especiales-20261206071148.html"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -127,11 +127,11 @@
     },
     "google_news": {
       "ok": true,
-      "items": 1
+      "items": 0
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
