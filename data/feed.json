@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-08T01:50:01+01:00",
+  "generated_at": "2026-12-08T12:22:23+01:00",
   "items": [
+    {
+      "id": "b441485913d86b6aa9",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-08T08:55:05+01:00",
+      "source": "Telemadrid",
+      "title": "La DGT prevé los mayores atascos de regreso a Madrid entre las 16:00 y las 23:00 horas en el cierre del puente",
+      "summary": "Normalidad en los accesos a Madrid a primera hora de la mañana",
+      "url": "https://www.telemadrid.es/noticias/madrid/dgt-preve-mayores-atascos-regreso_1_2862884.html"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -119,7 +131,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
