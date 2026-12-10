@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-09T23:19:14+01:00",
+  "generated_at": "2026-12-10T11:31:15+01:00",
   "items": [
+    {
+      "id": "3687acc69768648ab5",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-10T11:16:44+01:00",
+      "source": "Europa Press",
+      "title": "Torres tacha de \"asombroso\" que Madrid niegue la emergencia migratoria en Ceuta y le acusa de dejar sola a la ciudad",
+      "summary": "El ministro de Política Territorial y Memoria Democrática en funciones, Ángel Víctor Torres, ha tachado...",
+      "url": "https://www.europapress.es/epsocial/migracion/noticia-torres-tacha-asombroso-madrid-niegue-emergencia-migratoria-ceuta-le-acusa-dejar-sola-ciudad-20261210111512.html"
+    },
     {
       "id": "1b459f24731b1fde92",
       "type": "news",
@@ -121,17 +133,17 @@
     }
   ],
   "checks": {
-    "google_news": {
-      "ok": true,
-      "items": 1
-    },
     "official": {
       "ok": false,
       "error": "RuntimeError"
     },
+    "google_news": {
+      "ok": true,
+      "items": 1
+    },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
