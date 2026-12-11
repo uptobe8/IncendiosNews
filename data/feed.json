@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-11T04:46:32+01:00",
+  "generated_at": "2026-12-11T21:11:53+01:00",
   "items": [
-    {
-      "id": "f99ecbcd9cfef96bdd",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Piedralaves",
-      "published": "2026-12-10T19:00:00+01:00",
-      "source": "Tribuna de Ávila",
-      "title": "Piedralaves crea un belén con las cenizas del incendio para ayudar a los afectados",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXJYaURYd09sb2dQS3BlUGxFaGtWQmVGZVY1RmZQU21ZUGwtTU13clZkYmZwb1pVQ25uNVRna09tVTladDByR0hNYXkwN0VReEtOSUFWR0RKSXVGTG1IYXFreHFxb05maDFWeTFGbUppazBZYnBITHFvR1pHRnQwbzFNZWhaTVRLWGpvVklQSjJxckVfWWViX1ZsNjBBTmdzM1NaWEl2QVdsRVgtVG0wbklyTkFqd0VQNmlnMWNJMXh3OWIteUE?oc=5"
-    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -127,7 +115,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 1
+      "items": 0
     },
     "direct_media": {
       "ok": true,
