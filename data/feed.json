@@ -1,29 +1,17 @@
 {
-  "generated_at": "2026-12-10T11:31:15+01:00",
+  "generated_at": "2026-12-11T04:46:32+01:00",
   "items": [
     {
-      "id": "3687acc69768648ab5",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-10T11:16:44+01:00",
-      "source": "Europa Press",
-      "title": "Torres tacha de \"asombroso\" que Madrid niegue la emergencia migratoria en Ceuta y le acusa de dejar sola a la ciudad",
-      "summary": "El ministro de Política Territorial y Memoria Democrática en funciones, Ángel Víctor Torres, ha tachado...",
-      "url": "https://www.europapress.es/epsocial/migracion/noticia-torres-tacha-asombroso-madrid-niegue-emergencia-migratoria-ceuta-le-acusa-dejar-sola-ciudad-20261210111512.html"
-    },
-    {
-      "id": "1b459f24731b1fde92",
+      "id": "f99ecbcd9cfef96bdd",
       "type": "news",
       "severity": "info",
       "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-12-09T14:45:00+01:00",
-      "source": "Diario de Ávila",
-      "title": "El delegado confía en recuperar la zona del fuego con apoyo estatal",
+      "town": "Piedralaves",
+      "published": "2026-12-10T19:00:00+01:00",
+      "source": "Tribuna de Ávila",
+      "title": "Piedralaves crea un belén con las cenizas del incendio para ayudar a los afectados",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRXhkS2wxRk15UlQ3andZQlpNUTEyVW5MMHhSa092SjA3QWZoVEU0SGFEamJ0N05nXzQxM2pMcVJOZThTUkJ3eEFlQXFaOEh6bExIX3NGRHRSQ2wtWE1QZVRWcmZfUXBhWEFQNjgya2hjV192ak1XTUJoV0xZblQyZFBfTVdvQjNYbkx5YmFxRE5CSFo3Tm5JM2FIa3pWMEdWZEpCUGg4MFF3UnVyc0pNUzU3Q1N1Y2dBUUlsTmh1Z3ZFX2lJV2xkUUZkOUdqOUx4YTBIQzdIS2o?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXJYaURYd09sb2dQS3BlUGxFaGtWQmVGZVY1RmZQU21ZUGwtTU13clZkYmZwb1pVQ25uNVRna09tVTladDByR0hNYXkwN0VReEtOSUFWR0RKSXVGTG1IYXFreHFxb05maDFWeTFGbUppazBZYnBITHFvR1pHRnQwbzFNZWhaTVRLWGpvVklQSjJxckVfWWViX1ZsNjBBTmdzM1NaWEl2QVdsRVgtVG0wbklyTkFqd0VQNmlnMWNJMXh3OWIteUE?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -143,7 +131,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 1
+      "items": 0
     }
   },
   "refresh_seconds": 300
