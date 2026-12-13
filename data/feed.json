@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-13T03:14:34+01:00",
+  "generated_at": "2026-12-13T17:07:33+01:00",
   "items": [
+    {
+      "id": "4f7955e36fb02185b9",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-13T15:30:29+01:00",
+      "source": "ABC",
+      "title": "Comunidad de Madrid premia la labor de los servicios de emergencias en incendios de Sierra Oeste",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1VDSjhpMlYwWjd4cnBQd2paMC15X2Y3Wld4ZjdrRVg4ajJZdDE5LWNIQUpCWWJXUVV6ZjNrWVpGcUswWFlaMGRKSHJMejR0c3FPSm93Uk9WWE5OMWpHaVFwV00tNEZqX1BCUnZSOEFfSlVsZVgzRVhiTXRqVkd0VWdCYUNrVmNZdFluY19sTjc3am5VcTVOV3JoWFNZbGxxbkVkN2pJZElNR1d5dERv0gG0AUFVX3lxTFBWQTRzRlA0U0tucmNuV0FaRS0tdUJ5VG96SWFhai03VmZmank1Sy16TjFVRm1ZbnIyNjFmY1BRdmtVZU5EcTA2VUZIWFQ2VVRTX3JGcWJfLUlFeWdDWVRNOEk5VGJzdER1SEhFR04wa3BGNmVBaUpKV0hTMEpmYTBsazZHOF85TTR3a2FUWjZ4MHowN0o4UVVGbi1NdElOOWtWNWRHcGp1ZlNfeVZrcmhMcEIwOA?oc=5"
+    },
+    {
+      "id": "e73a4d333797138372",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-13T15:12:28+01:00",
+      "source": "EFE Comunica",
+      "title": "La Comunidad de Madrid distingue a los servicios de emergencias",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaV9RWFlBMDRVMTNBQVJQVTBIMk1BVl9MZFZycjlIMGRyM1hwLWtpdGZjUVlPcHgydHRaMXNabTQzZlFPNG9uWkE5aEJQWGVzc242T2ZZY0xhZE44bWNTZVZqYkY3WjNYYTdEMXlpSEdPQWgwYi1DSnlYR2VSX0dSd3BMdC0zTTBIdU9ueUU3cnBhZ1F4bkwxTWlIbEsxOGs?oc=5"
+    },
+    {
+      "id": "80815f84524962ffcc",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-13T14:42:55+01:00",
+      "source": "Telemadrid",
+      "title": "La Sierra Oeste llevan sus productos artesanos al Mercado de Motores para reactivar el turismo tras el incendio",
+      "summary": "El estand cuenta con degustaciones de chocolate, catas de vino y cerveza y talleres de arreglos florales navideños",
+      "url": "https://www.telemadrid.es/noticias/sociedad/sierra-oeste-llevan-productos-artesanos_1_2871888.html"
+    },
+    {
+      "id": "2ce60f095de591956c",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-13T14:36:39+01:00",
+      "source": "ABC",
+      "title": "La Comunidad de Madrid distingue la labor de servicios de emergencias en incendios Sierra Oeste",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanFpMXFQX1MzVlZaQ2NCeldQcGhyNmdnQmdPRFZ1bHZyeEk3RXhjTmpUOU82bEI0U3BaMU5aMXVzNGdCbkdJQ3U5SXZQWUk3TDFiTjhNRF9vd3FvU2ZLRmVNUlgzcTBEVDd6dWhKSHphalB6bFZ1ZmZzakpySWlHWjF4RDNNOUVjcnZlbzE4emVSYWRpSmhrUk9oZ1Q5eXRWRVlUdGNjUVJfaVdmenZSa2FsUdIBuAFBVV95cUxNMzFHQkNOdkEwSXB6SzhtYm1IU01qbmg0QUJsUDZzVDRQNElIbnJ5ZGVjQVlPYzdxWlhmUWs4dXp4Nl9lVkNCQnYtOWY2b2ZTTVJic1NEV1l6WmlrNll2NllMT0FCTjY5cWM3bC1lYWdTV0JOTnU2Y1o5N3JMRlBOV0hLb0RhTUFBQ2ZURVh0MUJsa1RDV1dqVTFlNXlla2tPRWRjbklER3hYbDE4d0VPNDVRV3R2ei0t?oc=5"
+    },
+    {
+      "id": "75084590a6eb511c23",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-13T09:37:51+01:00",
+      "source": "Europa Press",
+      "title": "Más Madrid pide llevar la Línea 3 de Metro de Madrid a Leganés con parada en Zarzaquemada",
+      "summary": "Más Madrid ha pedido que la Comunidad de Madrid lleve la Línea 3 de Metro de Madrid a Leganés y que...",
+      "url": "https://www.europapress.es/madrid/noticia-mas-madrid-pide-llevar-linea-metro-madrid-leganes-parada-zarzaquemada-20261213093751.html"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -111,7 +171,7 @@
   "checks": {
     "google_news": {
       "ok": true,
-      "items": 0
+      "items": 4
     },
     "official": {
       "ok": false,
@@ -119,7 +179,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 3
     }
   },
   "refresh_seconds": 300
