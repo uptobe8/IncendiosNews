@@ -1,53 +1,101 @@
 {
-  "generated_at": "2026-12-14T07:23:17+01:00",
+  "generated_at": "2026-12-15T03:23:02+01:00",
   "items": [
     {
-      "id": "9cb6a3193c5583d541",
+      "id": "231fd455f3566f6af9",
       "type": "news",
       "severity": "info",
       "province": "Madrid",
       "town": "Comunidad de Madrid",
-      "published": "2026-12-14T02:00:13+01:00",
-      "source": "La Razón",
-      "title": "La Sierra Oeste empieza a levantar sus casas tras los incendios de este verano",
+      "published": "2026-12-15T00:05:00+01:00",
+      "source": "El Mundo",
+      "title": "La Navidad ilumina la Sierra Oeste en su invierno más complicado: \"Queremos acompañar a las familias que siguen recuperándose del incendio\"",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTkhxZXd4OHJFNkhUWXRiSHNsRHc1Sk9DXzdweWdNa1dySjBRSy0wa2hjOVJKMHpwOERNMWpQZF9RSUJXYjg2NnlUQmlvZmZ5SHE5eUY0TkZ3ZlR6X0hBRERQY3RGY0hvaUgxTTlHc2kyd3ZzVm9od0VsemE1bnlGUWo5d1NKTE9hY013SGp4WTZ2bjFtOXl3aHJvTkJ2NGRNSnRhNG1iM2hSeDlVYVlka3FtTXhiSmo0cEFqaUhiaThpa2w2YnlDS9IB3AFBVV95cUxQLWpfWVFHRjZPSEVWVTI2SkhiUlc2dmhtSmFwX1FILUdEb09ZeExnS2lDV0UzMUdQcVpiVFlMZTJ0QVJUbTRlZXJvNFVEd2NxY05NNFltZVBPTWlZQ0k3dG5VOTZqb043QWdHcXk4cUZOVzhaa0R2R3FKNVRUTjgwNnU0MUJfS0hLdlFFcVFtNHByLVhDUmVkMGtwZE9xQXkycWhETnQxamtMM1RhR1VXSFJzRzd2bHJoa1ZqMmJzN3h3QkNQcnAxYUJScS1HYXFELUZ6a2xZbk9iN1lC?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zNjl1WEVYWmdhVDJPR2JJcjJGQjhHaXROSW5XVlg1Uy1panNWZzdlTmhjZFdrTXRGWDlERkttdThjRU1ZSDg1aVZMcEc0SEZfaFBuU1dVenZ1ejdJT24zRV84VWVNSWVJSWhEaUF5Snduenl1ZVd2M2Jn0gF6QVVfeXFMTWZTMVduUnZNc1VmZ2VfLVpPa3pkWl9xLWdvdDdzWmwxcnBSMlkxa2FxRjJRVG1fZDVGaEJVbTlxNndUdWZtSlRiZmxMUWtNVjdCMWtzNVRVQWZxS3l3M3B2d3dXeHdfSG1UVjdfeWFNZGJHU2NDVmRHWnc?oc=5"
     },
     {
-      "id": "4f7955e36fb02185b9",
+      "id": "6b6e928a2496c6dcd0",
       "type": "news",
       "severity": "info",
       "province": "Madrid",
       "town": "Comunidad de Madrid",
-      "published": "2026-12-13T15:30:29+01:00",
+      "published": "2026-12-14T15:57:59+01:00",
       "source": "ABC",
-      "title": "Comunidad de Madrid premia la labor de los servicios de emergencias en incendios de Sierra Oeste",
+      "title": "La Navidad resucita a la Sierra Oeste tras la pesadilla del fuego: «Hemos vuelto a nacer»",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1VDSjhpMlYwWjd4cnBQd2paMC15X2Y3Wld4ZjdrRVg4ajJZdDE5LWNIQUpCWWJXUVV6ZjNrWVpGcUswWFlaMGRKSHJMejR0c3FPSm93Uk9WWE5OMWpHaVFwV00tNEZqX1BCUnZSOEFfSlVsZVgzRVhiTXRqVkd0VWdCYUNrVmNZdFluY19sTjc3am5VcTVOV3JoWFNZbGxxbkVkN2pJZElNR1d5dERv0gG0AUFVX3lxTFBWQTRzRlA0U0tucmNuV0FaRS0tdUJ5VG96SWFhai03VmZmank1Sy16TjFVRm1ZbnIyNjFmY1BRdmtVZU5EcTA2VUZIWFQ2VVRTX3JGcWJfLUlFeWdDWVRNOEk5VGJzdER1SEhFR04wa3BGNmVBaUpKV0hTMEpmYTBsazZHOF85TTR3a2FUWjZ4MHowN0o4UVVGbi1NdElOOWtWNWRHcGp1ZlNfeVZrcmhMcEIwOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZTR6WVlTSnFOdVMtRXkxOS1WYXkyMlhLcF9CQ2N4SWVrY09Wd3NSbnVmcU1fa2NkaGFadUNuOXl2ZVkyZUJzbnMwbFdQMGZuYzQyWGtyMzBDR2JLUHNvTG9FQkh5bktPeEt5Unh5RmFSamwxRGtDVW1zak96NWFoclBUM25VZmE2X01oRHpIX3FWWWo0VUppekxUaUV3SDgxVXU5bFVybmpJd9IBrwFBVV95cUxNRWczRVQ0eDVpbEJLSDR4aEFNVDRmR05XaDZfS0NnNmdXM1dkSDRBWGl5SHRYOVE5TFYyMVRNWnRXSDBBRmpwMjhVYVM0Z09xck95QmI5UHM5YUUxZndJMFMtbk9qdUxWRFpLRkFQM0g3bVdxX0hVeExnd0NTNDFWek5CdmNIQ3YwcF9LR0V1ZUVzVWlhRVNVd0FJaXl4UmNZdTBvZ2V2aGFqcGk4cG4w?oc=5"
     },
     {
-      "id": "fee8c75035aea8118f",
+      "id": "8acf010e69b1f60303",
       "type": "news",
       "severity": "info",
       "province": "Madrid",
       "town": "Comunidad de Madrid",
-      "published": "2026-12-13T15:10:00+01:00",
-      "source": "EFE Servicios",
-      "title": "La Comunidad de Madrid distingue la labor de servicios de emergencias en incendios Sierra Oeste",
+      "published": "2026-12-14T13:42:25+01:00",
+      "source": "Cadena SER",
+      "title": "Collado Villalba recibe la Mención de Honor de la Comunidad de Madrid por su ayuda en el incendio de la Sierra Oeste",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSE5IdFRaMnVZRG1VbFFWM3VFMXh5cFhILWxPSjFhdWEySjJidThlb3p4RXprQkVjRGxFVy1wN2lFbEdBOTNXUVpRU2RqZmItcHBXS1VuRTNROUlkSTFPcDkyUURDbHg1emljTFFtUy1kMVpRXzJnR2dBQ0ZaODI0VnkwT1pScXZzU1BTMFlZbHNQTzJ2bVdTOFJRWUExeWlOQWhQeUx0OWtGTFpJLUhSckY5VC1EcHJtZmdPWFdtdDN6RHZaZ1JRMUlNOW5DdnV6clZF?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPRzdxSGF0UDZ4TzAtQVRXd2M1Z0NSd3YtN0JidGFWSDhmUUd2ckFXdE1YNkI1TE5xakFuQzNhcXJFekszYTJSYy0wWmxUUVNZenlDZlNPeWFKOUJEcTgtOVl5TDRjUmlKd05HeUJIWkJnck9JMnppdVV0OWdfVmY2YzhqUUVSeENlZTNRTU16WVJNNzJEZUNScjMzOGJ1cmVmMVhvT2xUeWtXN3M1a0x3UVdlNFhSU2sweEpnV3gxN3hydFlFMVJrbG8xRFZaaWFzcmFOOGdhUFdWVzBOYWdNOUFBZEE5Ti1McXk3QjBWZ3JRQmt6YjNDQU11dGRTTjJkTENzY1NCVEhZeC1mQjlILWdUdkhIUzRmc1pB0gGbAkFVX3lxTE9HN3FIYXRQNnhPMC1BVFd3YzVnQ1J3di03QmJ0YVZIOGZRR3ZyQVd0TVg2QjVMTnFqQW5DM2FxckV6SzNhMlJjLTBabFRRU1l6eUNmU095YUo5QkRxOC05WXlMNGNSaUp3Tkd5QkhaQmdyT0kyeml1VXQ5Z19WZjZjOGpRRVJ4Q2VlM1FNTXpZUk03MkRlQ1JyMzM4YnVyZWYxWG9PbFR5a1c3czVrTHdRV2U0WFJTazB4SmdXeDE3eHJ0WUUxUmtsbzFEVlppYXNyYU44Z2FQV1ZXME5hZ005QUFkQTlOLUxxeTdCMFZnclFCa3piM0NBTXV0ZFNOMmRMQ3NjU0JUSFl4LWZCOUgtZ1R2SEhTNGZzWkE?oc=5"
     },
     {
-      "id": "80815f84524962ffcc",
+      "id": "195ac8ad8279e36030",
       "type": "news",
       "severity": "info",
       "province": "Madrid",
       "town": "Comunidad de Madrid",
-      "published": "2026-12-13T14:42:55+01:00",
+      "published": "2026-12-14T10:58:55+01:00",
+      "source": "Europa Press",
+      "title": "La Comunidad recibe 31 solicitudes en un mes para reparar viviendas dañadas en el incendio de la Sierra Oeste",
+      "summary": "La Comunidad de Madrid ha recibido 31 solicitudes durante el primer mes de la convocatoria de ayudas...",
+      "url": "https://www.europapress.es/madrid/noticia-comunidad-recibe-31-solicitudes-mes-reparar-viviendas-danadas-incendio-sierra-oeste-20261214105855.html"
+    },
+    {
+      "id": "643350486467345b2c",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-14T10:41:27+01:00",
+      "source": "Europa Press",
+      "title": "Madrid registra un aumento del 12,5% de los desahucios y un descenso del 19,4% de los concursos en el tercer trimestre",
+      "summary": "MADRID 14 Dic. (EUROPA PRESS) - Los lanzamientos practicados en toda La Comunidad de Madrid (487)...",
+      "url": "https://www.europapress.es/madrid/noticia-madrid-registra-aumento-125-desahucios-descenso-194-concursos-tercer-trimestre-20261214104127.html"
+    },
+    {
+      "id": "83a696dd83a8dee57e",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Burgohondo",
+      "published": "2026-12-14T09:41:18+01:00",
+      "source": "ABC",
+      "title": "La herida del incendio de Burgohondo: «Décadas» para recuperar y «si todo va bien, el año que viene puede haber cierta regeneración»",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWEN6OExUSWl5ZVFYSjRoZE5zdTJCQ18xODdRcnlMQ0pxcFhlUy1HUlRtd25GMXo2X3ZhOGxGUDZYQjRzSUNZMGpwYjJsZThnZWZqZTNtNVRpTm1kTUNpalI2ZlB3d1Bwd3ktYjhQak9mWGY2V081T3NUSk5GWDkyZ01iVkdaQzJRQmtvYXdzY3NscVFUQzdEaUZfakpKUlB4T08xV251emtKaEJ1MzFEVFhIVGZuWmfSAbwBQVVfeXFMT2tuNmFMOFFveEo4UjQxOWRqN0p0a09qaVZ6ZzRONGtxZzYwcXExaThOUm10ZkN0MDBuZ3VIUEZZSkRrTzNpT0Y3M3NjVUx4d2I5RHprRzhGWTh5ZF81VWRfalFPZ3Uya2hBUzRZcEZSLVE0WjhRSzNwX3FvY2NCd1BaR1BScTdXbEE1aHotSFR3MHYzQnlBNmF2a1pzbXVZZFFFcWE0d3lGMkxBRmttemN2V2NTRXAxelpGWTg?oc=5"
+    },
+    {
+      "id": "7a1d92a5b965911134",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-14T09:00:32+01:00",
+      "source": "Cadena SER",
+      "title": "La Comunidad de Madrid reconoce a Alcobendas por su colaboración durante los incendios de la Sierra Oeste",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYW1Td3dTUjA5UDdGX08zcmNyX2tLVE90QW5vWVlocHNoektoSURZRFVTTm45LTFydnVVWG80aF9zLVF3Q3lBaXNGOENqMnZvc3Itb3lOLVRNZm85bkh0SlltcnVucTM3eUR5MVpRQ3RmWjlWaElILU9yUmxVLXhyQVkwMUNhMFVJaUlHTk4yUWh6cVNWVlhWbW1ObUU0akVxU0pzZHJjc3F6Nl9CNllOQi04TDNUai1VNV9CWnVDUTNGbjZSWVd6RlhhWkhLQWxSbXo2NXRTQ3UtNXZpQnBCMl9xVW5Ea0xESk8zVUZna21zZ2hXMHcxLTVENE5mNXZ6X0NnUFhOeVRRenPSAYsCQVVfeXFMTWFtU3d3U1IwOVA3Rl9PM3Jjcl9rS1RPdEFub1lZaHBzaHpLaElEWURVU05uOS0xcnZ1VVhvNGhfcy1Rd0N5QWlzRjhDajJ2b3NyLW95Ti1UTWZvOW5IdEpZbXJ1bnEzN3lEeTFaUUN0Zlo5VmhJSC1PclJsVS14ckFZMDFDYTBVSWlJR05OMlFoenFTVlZYVm1tTm1FNGpFcVNKc2RyY3NxejZfQjZZTkItOEwzVGotVTVfQlp1Q1EzRm42UllXekZYYVpIS0FsUm16NjV0U0N1LTV2aUJwQjJfcVVuRGtMREpPM1VGZ2ttc2doVzB3MS01RDROZjV2el9DZ1BYTnlUUXpz?oc=5"
+    },
+    {
+      "id": "dd1acb1f72482b86ab",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-13T14:42:00+01:00",
       "source": "Telemadrid",
       "title": "La Sierra Oeste llevan sus productos artesanos al Mercado de Motores para reactivar el turismo tras el incendio",
       "summary": "El estand cuenta con degustaciones de chocolate, catas de vino y cerveza y talleres de arreglos florales navideños",
-      "url": "https://www.telemadrid.es/noticias/sociedad/sierra-oeste-llevan-productos-artesanos_1_2871888.html"
+      "url": "https://www.telemadrid.es/noticias/madrid/sierra-oeste-llevan-productos-artesanos_1_2871888.html"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -167,7 +215,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 1
+      "items": 3
     }
   },
   "refresh_seconds": 300
