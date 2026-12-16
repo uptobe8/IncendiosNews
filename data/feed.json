@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:55:47+01:00",
+  "generated_at": "2026-12-16T10:42:35+01:00",
   "items": [
     {
       "id": "7d8c33de2ec5823e7d",
@@ -12,18 +12,6 @@
       "title": "Cuatro atendidos por humo y 22 vecinos rescatados en el incendio de una vivienda en la calle Alcalá de Madrid",
       "summary": "Cuatro personas han sido atendidas este martes por inhalación de humo, dos de ellas trasladadas a un...",
       "url": "https://www.europapress.es/madrid/noticia-cuatro-atendidos-humo-22-vecinos-rescatados-incendio-vivienda-calle-alcala-madrid-20261215083350.html"
-    },
-    {
-      "id": "231fd455f3566f6af9",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-15T00:05:00+01:00",
-      "source": "El Mundo",
-      "title": "La Navidad ilumina la Sierra Oeste en su invierno más complicado: \"Queremos acompañar a las familias que siguen recuperándose del incendio\"",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zNjl1WEVYWmdhVDJPR2JJcjJGQjhHaXROSW5XVlg1Uy1panNWZzdlTmhjZFdrTXRGWDlERkttdThjRU1ZSDg1aVZMcEc0SEZfaFBuU1dVenZ1ejdJT24zRV84VWVNSWVJSWhEaUF5Snduenl1ZVd2M2Jn0gF6QVVfeXFMTWZTMVduUnZNc1VmZ2VfLVpPa3pkWl9xLWdvdDdzWmwxcnBSMlkxa2FxRjJRVG1fZDVGaEJVbTlxNndUdWZtSlRiZmxMUWtNVjdCMWtzNVRVQWZxS3l3M3B2d3dXeHdfSG1UVjdfeWFNZGJHU2NDVmRHWnc?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -133,13 +121,13 @@
     }
   ],
   "checks": {
-    "google_news": {
-      "ok": true,
-      "items": 1
-    },
     "official": {
       "ok": false,
       "error": "RuntimeError"
+    },
+    "google_news": {
+      "ok": true,
+      "items": 0
     },
     "direct_media": {
       "ok": true,
