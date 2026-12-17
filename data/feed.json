@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-17T08:09:58+01:00",
+  "generated_at": "2026-12-17T15:20:17+01:00",
   "items": [
+    {
+      "id": "54b78f100ae05a4e1a",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-17T14:51:05+01:00",
+      "source": "Telemadrid",
+      "title": "Los presupuestos de la Comunidad de Madrid aumentan un 10,6% los fondos de Sanidad y un 11,2% los de Educación",
+      "summary": "Se trata de las cuartas y últimas Cuentas del Gobierno regional en esta Legislatura, con cifra récord de 32.911,5 millones de euros",
+      "url": "https://www.telemadrid.es/noticias/nacional/presupuestos-comunidad-madrid-aumentan-10_1_2881018.html"
+    },
+    {
+      "id": "f935e355bd73ca1059",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-17T13:22:58+01:00",
+      "source": "Diario de Ávila",
+      "title": "15,7 millones para dinamizar la zona afectada por el incendio",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1Q0aGRkTnhmUHBBakhYS3V0Y1dOU1NFNDB1OVlFTDlObW51UHc5REtlRVJRVkw3MjN6dlBfMFFiZ1o2Ym1DVVROaVowbWYyVnJyZHV5MVo1azNzNmp5ZnNlbEk5SXNuaUdGLWYxZC1XSnR5UlhndUhPNGgxN241NmlUTGFiMU1jeUh2ZENjeF92R1BVTmdrZTBJdTFqbmtESDJiMDIyaVdPWGVvZlo2Z0Q2RnVPeV9lcU5TOFU4TDRILWw2UURnUE9IcjJCcjBmblhhMjBDYjVKZw?oc=5"
+    },
     {
       "id": "0792df5c3a55a85f8b",
       "type": "news",
@@ -12,30 +36,6 @@
       "title": "Galardón a la Escuela de Policía por su acogida tras el fuego",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUUJOSHVMV05BVGpCck9LUXpCcTRxeGtjMi1tY0pBM2FxOTRZX1h5YXdSM0h2d3A4WkY0Tzc5enRkbWg5TlFuTlRoemhKUzk1aE9USzlXU25aamx4SGJsT2dmdElSbWgwaHE4a09GcEhsSzJBNVhBeUYyX1JQYUFrVmRsWUsxcW5EdlVuTmsyaFVWd0FXc2FINFdWWU9KQnp4VXV2Y1BVZG52ZFJEako2YkRuOXdERjh6b0s1cVlCUElySklsRGtkbXZEWFNuZmVXclI4bXRWdlNIQQ?oc=5"
-    },
-    {
-      "id": "24506b8eb0e4b7f743",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-16T13:22:16+01:00",
-      "source": "Madrid Actual",
-      "title": "Madrid destina 11,4 millones de euros a los montes quemados",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkQ1UmtDRlRpS0hoMzI2Q1Q3TmU3aFBaYUJMeEJPTnNwYUFJdzRFTkd0bnZuYUhlNlExNjc4MUVWa0pHdFFQQWZBdEZ2TlFlc1NZMlBjMjUwa0hoRy0tX1FYY1F0Nm9CMWp4WERPZkJIcEhZVHE4UTBVcHFIRDh1UTgzYmIzbTZUYTFtcWxYd0hhZ1VfWFl4Z0t0NUpXLUFLQ2FyM19ZNmJlQWJfSDlTSUx3Y2lhTDBnZmVWYzBpUGRIVmlSNG9LZ1JsWU9KdGxu?oc=5"
-    },
-    {
-      "id": "f21dd53e73cb52a948",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-16T12:39:00+01:00",
-      "source": "Telemadrid",
-      "title": "La petición de ayudas para rehabilitar viviendas afectadas por los incendios de la Sierra Oeste finalizará en enero",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZnY1N3dubjN1dHNQMmEwZk1TT0ptV3I3T19MRWpIcG9rYjNjUFJ1Wl9fbDlhTE5ldGpBbFJNTU1qcWlUalllaXF5cUIxWGE0bElpODlPV0wxRmYxZjRibHpZR0czbk9NN1ZFWlBkWW82ZDF6QnBFY1VKeUt1X19rTWpUY0dobjRqMXE0NUtRQmNRTWNITmh1Vjc0WWdjY0NOdmxOMWoxVdIBrAFBVV95cUxOUkd4QTRCdllPSnFNanI0RHVDRjFsaEFZWFlQRlBLcDhGcENILUZzTWNhV0RNR1NaUHFyZXdkUm9UTmFrTzVSN2ZxQWFFYXlkY2lmQ3d3Q2FvZ1ljZjJ3UXEtNzBkQmxSRDUtS2hJcUdsZy1kSTMwUFFqdy1DNERZYkFsVXNITzFSYUhjZ3F5UlRRcW5VNXRTZDJUUjhhbjd5cU12czNXWEI1ZXMy?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -151,11 +151,11 @@
     },
     "google_news": {
       "ok": true,
-      "items": 5
+      "items": 4
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
