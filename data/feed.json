@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-17T15:20:17+01:00",
+  "generated_at": "2026-12-17T20:08:57+01:00",
   "items": [
-    {
-      "id": "54b78f100ae05a4e1a",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-17T14:51:05+01:00",
-      "source": "Telemadrid",
-      "title": "Los presupuestos de la Comunidad de Madrid aumentan un 10,6% los fondos de Sanidad y un 11,2% los de Educación",
-      "summary": "Se trata de las cuartas y últimas Cuentas del Gobierno regional en esta Legislatura, con cifra récord de 32.911,5 millones de euros",
-      "url": "https://www.telemadrid.es/noticias/nacional/presupuestos-comunidad-madrid-aumentan-10_1_2881018.html"
-    },
     {
       "id": "f935e355bd73ca1059",
       "type": "news",
@@ -24,18 +12,6 @@
       "title": "15,7 millones para dinamizar la zona afectada por el incendio",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1Q0aGRkTnhmUHBBakhYS3V0Y1dOU1NFNDB1OVlFTDlObW51UHc5REtlRVJRVkw3MjN6dlBfMFFiZ1o2Ym1DVVROaVowbWYyVnJyZHV5MVo1azNzNmp5ZnNlbEk5SXNuaUdGLWYxZC1XSnR5UlhndUhPNGgxN241NmlUTGFiMU1jeUh2ZENjeF92R1BVTmdrZTBJdTFqbmtESDJiMDIyaVdPWGVvZlo2Z0Q2RnVPeV9lcU5TOFU4TDRILWw2UURnUE9IcjJCcjBmblhhMjBDYjVKZw?oc=5"
-    },
-    {
-      "id": "0792df5c3a55a85f8b",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-12-16T17:31:01+01:00",
-      "source": "Diario de Ávila",
-      "title": "Galardón a la Escuela de Policía por su acogida tras el fuego",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUUJOSHVMV05BVGpCck9LUXpCcTRxeGtjMi1tY0pBM2FxOTRZX1h5YXdSM0h2d3A4WkY0Tzc5enRkbWg5TlFuTlRoemhKUzk1aE9USzlXU25aamx4SGJsT2dmdElSbWgwaHE4a09GcEhsSzJBNVhBeUYyX1JQYUFrVmRsWUsxcW5EdlVuTmsyaFVWd0FXc2FINFdWWU9KQnp4VXV2Y1BVZG52ZFJEako2YkRuOXdERjh6b0s1cVlCUElySklsRGtkbXZEWFNuZmVXclI4bXRWdlNIQQ?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -145,17 +121,17 @@
     }
   ],
   "checks": {
+    "google_news": {
+      "ok": true,
+      "items": 1
+    },
     "official": {
       "ok": false,
       "error": "RuntimeError"
     },
-    "google_news": {
-      "ok": true,
-      "items": 4
-    },
     "direct_media": {
       "ok": true,
-      "items": 1
+      "items": 0
     }
   },
   "refresh_seconds": 300
