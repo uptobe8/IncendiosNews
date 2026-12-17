@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:39:38+01:00",
+  "generated_at": "2026-12-17T02:04:59+01:00",
   "items": [
     {
       "id": "0792df5c3a55a85f8b",
@@ -24,30 +24,6 @@
       "title": "Evacuados 60 niños del colegio Garcilaso de la Vega de Toledo tras detectar un fuerte olor a gas",
       "summary": "El colegio Garcilaso de la Vega en Toledo ha sido evacuado este miércoles tras detectar un fuerte olor a...",
       "url": "https://www.europapress.es/castilla-lamancha/noticia-evacuados-60-ninos-colegio-garcilaso-vega-toledo-detectar-fuerte-olor-gas-20261216142853.html"
-    },
-    {
-      "id": "24506b8eb0e4b7f743",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-16T13:22:16+01:00",
-      "source": "Madrid Actual",
-      "title": "Madrid destina 11,4 millones de euros a los montes quemados",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTkQ1UmtDRlRpS0hoMzI2Q1Q3TmU3aFBaYUJMeEJPTnNwYUFJdzRFTkd0bnZuYUhlNlExNjc4MUVWa0pHdFFQQWZBdEZ2TlFlc1NZMlBjMjUwa0hoRy0tX1FYY1F0Nm9CMWp4WERPZkJIcEhZVHE4UTBVcHFIRDh1UTgzYmIzbTZUYTFtcWxYd0hhZ1VfWFl4Z0t0NUpXLUFLQ2FyM19ZNmJlQWJfSDlTSUx3Y2lhTDBnZmVWYzBpUGRIVmlSNG9LZ1JsWU9KdGxu?oc=5"
-    },
-    {
-      "id": "f21dd53e73cb52a948",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-16T12:39:00+01:00",
-      "source": "Telemadrid",
-      "title": "La petición de ayudas para rehabilitar viviendas afectadas por los incendios de la Sierra Oeste finalizará en enero",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZnY1N3dubjN1dHNQMmEwZk1TT0ptV3I3T19MRWpIcG9rYjNjUFJ1Wl9fbDlhTE5ldGpBbFJNTU1qcWlUalllaXF5cUIxWGE0bElpODlPV0wxRmYxZjRibHpZR0czbk9NN1ZFWlBkWW82ZDF6QnBFY1VKeUt1X19rTWpUY0dobjRqMXE0NUtRQmNRTWNITmh1Vjc0WWdjY0NOdmxOMWoxVdIBrAFBVV95cUxOUkd4QTRCdllPSnFNanI0RHVDRjFsaEFZWFlQRlBLcDhGcENILUZzTWNhV0RNR1NaUHFyZXdkUm9UTmFrTzVSN2ZxQWFFYXlkY2lmQ3d3Q2FvZ1ljZjJ3UXEtNzBkQmxSRDUtS2hJcUdsZy1kSTMwUFFqdy1DNERZYkFsVXNITzFSYUhjZ3F5UlRRcW5VNXRTZDJUUjhhbjd5cU12czNXWEI1ZXMy?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -163,7 +139,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 5
+      "items": 3
     },
     "direct_media": {
       "ok": true,
