@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-18T08:23:03+01:00",
+  "generated_at": "2026-12-18T15:10:19+01:00",
   "items": [
-    {
-      "id": "f935e355bd73ca1059",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-12-17T13:22:58+01:00",
-      "source": "Diario de Ávila",
-      "title": "15,7 millones para dinamizar la zona afectada por el incendio",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV1Q0aGRkTnhmUHBBakhYS3V0Y1dOU1NFNDB1OVlFTDlObW51UHc5REtlRVJRVkw3MjN6dlBfMFFiZ1o2Ym1DVVROaVowbWYyVnJyZHV5MVo1azNzNmp5ZnNlbEk5SXNuaUdGLWYxZC1XSnR5UlhndUhPNGgxN241NmlUTGFiMU1jeUh2ZENjeF92R1BVTmdrZTBJdTFqbmtESDJiMDIyaVdPWGVvZlo2Z0Q2RnVPeV9lcU5TOFU4TDRILWw2UURnUE9IcjJCcjBmblhhMjBDYjVKZw?oc=5"
-    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -127,7 +115,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 1
+      "items": 0
     },
     "direct_media": {
       "ok": true,
