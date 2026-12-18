@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-18T15:10:19+01:00",
+  "generated_at": "2026-12-18T19:53:24+01:00",
   "items": [
+    {
+      "id": "b6993505993d6fa0cd",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-18T15:46:24+01:00",
+      "source": "ABC",
+      "title": "La Junta entrega 2,3 millones en ayudas a más de 4.600 familias afectadas por los incendios en Ávila",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdk9mZ3QyVjVrd0kxeHE4bHE2cmp0VUhEbExnVVZpeE1tVUEtVmJWaGRGajRwUGEydTBGN1g0ZHBVQ1d6cXJTNW5KV0dGbUxXeE5mMXBzWFRpUm45cmZibWRnRHRjM2RCTzVfSUhuT0lHTTdjYW1CTGtnQ2U1NjhxRDFIbk54elVSbDZQaXBtSVhxbTlfSzdMakFxQWdDRV9jLThza0syVkdmZUFheHdSWlhpdWc0OGvSAbwBQVVfeXFMTUhqZFp6VnpxOGJCbFFVMVhnU0JndFR3MzRFcmdRamJHVG5IN0wtempfdV9icE0xZC1zLUpzMDBudHpESFJJTklBem5naUc5ak1XV0std3FWYlVSNkdOWWFhSlhRNzdQOEtubnZaWkdjb0ZrMXZMb3BOazlMNmUzRU5uRlh6T2lpVEVQdFBJeldEeVdFaHRmS2paWVV1U0VYbTQ3R01wN202ZWZDcWt5V0lJdEthQUVQMWJWVlM?oc=5"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -115,7 +127,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "direct_media": {
       "ok": true,
