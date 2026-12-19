@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-19T07:57:45+01:00",
+  "generated_at": "2026-12-19T14:00:17+01:00",
   "items": [
+    {
+      "id": "23f334e0573ca7693f",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "El Tiemblo",
+      "published": "2026-12-19T10:36:52+01:00",
+      "source": "Europa Press",
+      "title": "Atendidas tres mujeres, una de ellas menor, por inhalación de humo en un incendio en El Tiemblo (Ávila)",
+      "summary": "Tres mujeres de unos diez, 20 y 45 años han sido atendidas por inhalación de humo tras el...",
+      "url": "https://www.europapress.es/castilla-y-leon/noticia-atendidas-tres-mujeres-ellas-menor-inhalacion-humo-incendio-tiemblo-avila-20261219103652.html"
+    },
     {
       "id": "b6993505993d6fa0cd",
       "type": "news",
@@ -131,7 +143,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
