@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-20T03:02:59+01:00",
+  "generated_at": "2026-12-20T08:56:32+01:00",
   "items": [
-    {
-      "id": "8daf3c369414e345ff",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Hoyo de Pinares",
-      "published": "2026-12-19T20:27:39+01:00",
-      "source": "Europa Press",
-      "title": "Una octogenaria intoxicada por humo en el incendio de una vivienda en El Hoyo de Pinares (Ávila)",
-      "summary": "Una mujer de unos 85 años ha resultado afectada por inhalación de humo en el incendio de...",
-      "url": "https://www.europapress.es/castilla-y-leon/noticia-octogenaria-intoxicada-humo-incendio-vivienda-hoyo-pinares-avila-20261219202739.html"
-    },
     {
       "id": "ae49b65d469d2dddb4",
       "type": "news",
@@ -24,18 +12,6 @@
       "title": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaElheVZ6Q2R5Z0tBWHk3ejZrc29La1ZydDVKYTJQRllibDJPVl9iekJyYkdvcTlRbC1ISGhCbWVXdDIycS1ZTlF5ZEh1RkYtTlZfMGRYUGlNcmVTQVpXcWZQdUtxTFNRYWZzckNFTU02VXBRTWx1cVBzM1dLckoyS245X3lvNHBMWkNEZVFIMXUzVC1Yb0dqMWhqWmItaFc2b183aFdCaVEwM3Y2ODduUDFRX1Q2MkNieHpwdTVPNkUteDRqQ0Z0MU5DbUxuek5FdDFV?oc=5"
-    },
-    {
-      "id": "23f334e0573ca7693f",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "El Tiemblo",
-      "published": "2026-12-19T10:36:52+01:00",
-      "source": "Europa Press",
-      "title": "Atendidas tres mujeres, una de ellas menor, por inhalación de humo en un incendio en El Tiemblo (Ávila)",
-      "summary": "Tres mujeres de unos diez, 20 y 45 años han sido atendidas por inhalación de humo tras el...",
-      "url": "https://www.europapress.es/castilla-y-leon/noticia-atendidas-tres-mujeres-ellas-menor-inhalacion-humo-incendio-tiemblo-avila-20261219103652.html"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -155,7 +131,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 2
+      "items": 0
     }
   },
   "refresh_seconds": 300
