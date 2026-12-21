@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-21T16:59:25+01:00",
+  "generated_at": "2026-12-21T23:55:34+01:00",
   "items": [
+    {
+      "id": "61ff332b76d5cb02fe",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Burgohondo",
+      "published": "2026-12-21T22:24:32+01:00",
+      "source": "Europa Press",
+      "title": "El Gobierno destina casi cinco millones de euros para la restauración \"hidrológico-forestal\" por incendio de Burgohondo",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNXZSbjNIZ1FINC04OW1QS1lySlhQQ0hBeTZRZkgwSmh1VFRMZ0NRVUxBdnNGTlFiWl9oNzMxazAwbG1PTlZyUjVXOGdQcDNWR1ZGdXhJUUdqc0FjdkdRUzlZSUlSZ251UW1nYTV3T1hFLXE3UjlPZmMwMkY1S05PRmN4dkYxdURvUGlvQjhPd1RCTG5IVmNtMV9PUXdzb3JwaGZGVjFuQmp3V0M1OGViUEg1TTRkamlXdElRNTZicnlDcVQtWU9XSl9VNVU1NDRDRnRtalNoX2hLYUstV1FqQ3Y4WFpLREJBbEttTm9mbkNrMk05ckNsZnpoVQ?oc=5"
+    },
     {
       "id": "50a12256e638dfa5ab",
       "type": "news",
@@ -127,11 +139,11 @@
     },
     "google_news": {
       "ok": true,
-      "items": 1
+      "items": 3
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 2
     }
   },
   "refresh_seconds": 300
