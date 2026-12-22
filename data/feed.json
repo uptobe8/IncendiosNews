@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-22T04:40:53+01:00",
+  "generated_at": "2026-12-22T11:48:57+01:00",
   "items": [
+    {
+      "id": "07f192c584a42a294b",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-22T07:05:04+01:00",
+      "source": "EFE - Agencia de noticias",
+      "title": "La cicatriz negra en la sierra oeste por un verano en el que el fuego fue la peor pesadilla",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXRJdS1nU3Ywc3RQbXM0WnVLOVRDSzRFZlo2Wmc0RzE0Zkpabkozb3lZRkVoZFNUZ2lIZ181XzI4U0JwNHZlTndQaGNnVVc3UFVmd0ZDdHJZRG1IUlJFX1dCRFkxX0hpbkJKQmJFUG00ZDBUZnRzbkRvODNFdUhCWjBkWEhYc01SRDBKV2FselVSNmUwMEhHeW00d0xHaVcwRGM4QVNIZHZabjQ?oc=5"
+    },
     {
       "id": "61ff332b76d5cb02fe",
       "type": "news",
@@ -139,11 +151,11 @@
     },
     "google_news": {
       "ok": true,
-      "items": 3
+      "items": 4
     },
     "direct_media": {
       "ok": true,
-      "items": 2
+      "items": 0
     }
   },
   "refresh_seconds": 300
