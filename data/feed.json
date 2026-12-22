@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:48:57+01:00",
+  "generated_at": "2026-12-22T18:44:14+01:00",
   "items": [
     {
       "id": "07f192c584a42a294b",
@@ -24,18 +24,6 @@
       "title": "El Gobierno destina casi cinco millones de euros para la restauración \"hidrológico-forestal\" por incendio de Burgohondo",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNXZSbjNIZ1FINC04OW1QS1lySlhQQ0hBeTZRZkgwSmh1VFRMZ0NRVUxBdnNGTlFiWl9oNzMxazAwbG1PTlZyUjVXOGdQcDNWR1ZGdXhJUUdqc0FjdkdRUzlZSUlSZ251UW1nYTV3T1hFLXE3UjlPZmMwMkY1S05PRmN4dkYxdURvUGlvQjhPd1RCTG5IVmNtMV9PUXdzb3JwaGZGVjFuQmp3V0M1OGViUEg1TTRkamlXdElRNTZicnlDcVQtWU9XSl9VNVU1NDRDRnRtalNoX2hLYUstV1FqQ3Y4WFpLREJBbEttTm9mbkNrMk05ckNsZnpoVQ?oc=5"
-    },
-    {
-      "id": "50a12256e638dfa5ab",
-      "type": "news",
-      "severity": "critical",
-      "province": "Ávila",
-      "town": "Burgohondo",
-      "published": "2026-12-21T12:01:31+01:00",
-      "source": "Europa Press",
-      "title": "Escuela de Policía e Hijas de la Caridad, Premios Espejo de Ávila por acoger a evacuados del incendio de Burgohondo",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcUR5dWR1Q3U0azdHZVk1ZFBtNXBZRFFKcGdqRE45OE0weE04NzlTODM1VVdjSk1oMWRsN3JmengwX3g0M1k5anhIRFdqUFlRVUxLdTExUHQxVlA2TnVNTDVRb1R6TmZ4MnBMVmJ6X1pBR0xxV05RSE9qeWRaMWlfRURGazZXRzhiVEtZdU1Rb3dMMElLV2tBTzhZVTdpQS1ncmdIZF9Ia1RjczM5ZXUyRk5NS0RKX3RRMHN3NFp6V0JrbWxWdWgwOTVYT2lYMkt4eENoUHpxWFVCcjBQbVBFbmpLN015bEtwVnRCelVWRQ?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -151,7 +139,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 4
+      "items": 5
     },
     "direct_media": {
       "ok": true,
