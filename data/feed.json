@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-22T18:44:14+01:00",
+  "generated_at": "2026-12-22T23:30:13+01:00",
   "items": [
+    {
+      "id": "133ffea71d12957d74",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-22T20:03:03+01:00",
+      "source": "Tribuna de Ávila",
+      "title": "Incendios en los bares de La Torre y Casas del Puerto",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjRBZ1JQMHFuNU1tZnF6TW1LRjlLajRHMDJObHpHTzZxeTFIMDVZQmZMU0E3SjNvaE51YWFRSGtWU0F5cnBnMFhtN1hXT2tmbVdNWlVRQ0lZNS1DblBFeUp2TXBXcURtNTFhLUNabDNVc09XaWJHZExhZHo5cjlSUlNYWHJiUDBUYnMycmNoS3g2aDRMY3ZCN0tKc3RKNkk?oc=5"
+    },
     {
       "id": "07f192c584a42a294b",
       "type": "news",
@@ -12,18 +24,6 @@
       "title": "La cicatriz negra en la sierra oeste por un verano en el que el fuego fue la peor pesadilla",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXRJdS1nU3Ywc3RQbXM0WnVLOVRDSzRFZlo2Wmc0RzE0Zkpabkozb3lZRkVoZFNUZ2lIZ181XzI4U0JwNHZlTndQaGNnVVc3UFVmd0ZDdHJZRG1IUlJFX1dCRFkxX0hpbkJKQmJFUG00ZDBUZnRzbkRvODNFdUhCWjBkWEhYc01SRDBKV2FselVSNmUwMEhHeW00d0xHaVcwRGM4QVNIZHZabjQ?oc=5"
-    },
-    {
-      "id": "61ff332b76d5cb02fe",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Burgohondo",
-      "published": "2026-12-21T22:24:32+01:00",
-      "source": "Europa Press",
-      "title": "El Gobierno destina casi cinco millones de euros para la restauración \"hidrológico-forestal\" por incendio de Burgohondo",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNXZSbjNIZ1FINC04OW1QS1lySlhQQ0hBeTZRZkgwSmh1VFRMZ0NRVUxBdnNGTlFiWl9oNzMxazAwbG1PTlZyUjVXOGdQcDNWR1ZGdXhJUUdqc0FjdkdRUzlZSUlSZ251UW1nYTV3T1hFLXE3UjlPZmMwMkY1S05PRmN4dkYxdURvUGlvQjhPd1RCTG5IVmNtMV9PUXdzb3JwaGZGVjFuQmp3V0M1OGViUEg1TTRkamlXdElRNTZicnlDcVQtWU9XSl9VNVU1NDRDRnRtalNoX2hLYUstV1FqQ3Y4WFpLREJBbEttTm9mbkNrMk05ckNsZnpoVQ?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -139,7 +139,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 5
+      "items": 2
     },
     "direct_media": {
       "ok": true,
