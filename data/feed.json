@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-23T03:50:15+01:00",
+  "generated_at": "2026-12-23T10:14:25+01:00",
   "items": [
+    {
+      "id": "36e68809b700d7fd6d",
+      "type": "news",
+      "severity": "critical",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-23T08:26:58+01:00",
+      "source": "Telemadrid",
+      "title": "Desalojo de madrugada en una discoteca del centro de Madrid tras varios altercados y denuncias por exceso de aforo",
+      "summary": "La Policía acudió a un local de la calle Barceló durante una fiesta de fin de exámenes",
+      "url": "https://www.telemadrid.es/noticias/madrid/desalojo-discoteca-calle-barcelo-madrid-exceso-aforo_1_2890472.html"
+    },
     {
       "id": "133ffea71d12957d74",
       "type": "news",
@@ -12,18 +24,6 @@
       "title": "Incendios en los bares de La Torre y Casas del Puerto",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjRBZ1JQMHFuNU1tZnF6TW1LRjlLajRHMDJObHpHTzZxeTFIMDVZQmZMU0E3SjNvaE51YWFRSGtWU0F5cnBnMFhtN1hXT2tmbVdNWlVRQ0lZNS1DblBFeUp2TXBXcURtNTFhLUNabDNVc09XaWJHZExhZHo5cjlSUlNYWHJiUDBUYnMycmNoS3g2aDRMY3ZCN0tKc3RKNkk?oc=5"
-    },
-    {
-      "id": "07f192c584a42a294b",
-      "type": "news",
-      "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-22T07:05:04+01:00",
-      "source": "EFE - Agencia de noticias",
-      "title": "La cicatriz negra en la sierra oeste por un verano en el que el fuego fue la peor pesadilla",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXRJdS1nU3Ywc3RQbXM0WnVLOVRDSzRFZlo2Wmc0RzE0Zkpabkozb3lZRkVoZFNUZ2lIZ181XzI4U0JwNHZlTndQaGNnVVc3UFVmd0ZDdHJZRG1IUlJFX1dCRFkxX0hpbkJKQmJFUG00ZDBUZnRzbkRvODNFdUhCWjBkWEhYc01SRDBKV2FselVSNmUwMEhHeW00d0xHaVcwRGM4QVNIZHZabjQ?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -135,7 +135,7 @@
   "checks": {
     "google_news": {
       "ok": true,
-      "items": 2
+      "items": 1
     },
     "official": {
       "ok": false,
@@ -143,7 +143,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
