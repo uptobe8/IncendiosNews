@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:03:31+01:00",
+  "generated_at": "2026-12-24T16:38:09+01:00",
   "items": [
     {
       "id": "02ea348ecf8fc04057",
@@ -12,30 +12,6 @@
       "title": "Inversión para reparar los sistemas de agua en los municipios afectados por el incendio de Burgohondo",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdHVnTFZiQ0JkUkNUZWg2TUV2ZUZKb3JDbXN0SEVyU3RmbE9MbnlhTW1yUU1JeVZTb0tzWi1XN2VLcEVWekNnQmFPdVowTzhyTU1Rd1U3OFliSHRkeE1abEdYUW1vbGhxY1N5Ry0xU09rV19ZNEtCbmNNdUY4ck0wQUtWazdRN0xNRTJBQktFLVRnUFRwTlJLNGJxUXBhVFV2OFREZDFjaWMtM3VuUkx3dUt4M2QwWmdwdzJNaG9lVjd4aFJNSk1aQmRQYUdEcTZnRjE2S0dYdDdWMkxxMzdZ?oc=5"
-    },
-    {
-      "id": "78a8b91e25c98d027f",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-12-23T12:10:20+01:00",
-      "source": "Diario de Ávila",
-      "title": "Nuevas obras de depuración y abastecimiento tras el incendio",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZkoyQUlKWXpFM0dGYlhrMW9GMTBRUkdtQmFITEhkVUNhNzFYVmZzME10d0xRRjBqVHM4YjVyX0FNWmhCNUVXVVFJNWs5NFY2cktCNzlvd1ZXYlNNeW41MndGQVUzNTVVdUZnM1NPTHc4cHVLVllCUENWd01XazM4c3ZqelNxemNQazBiVnhLTzlsdTFZQ3dNdDFFTnFsN3ptUi1mRVJoWndKMW4zdHoyQ2pkQmdwNExoZ1VGd3cyWUZlOEpUMmdMeFptZERBeUpvRVVoTlRxU1I?oc=5"
-    },
-    {
-      "id": "a8d39449513099089c",
-      "type": "news",
-      "severity": "info",
-      "province": "Toledo",
-      "town": "Provincia de Toledo",
-      "published": "2026-12-23T10:25:00+01:00",
-      "source": "La Tribuna de Toledo",
-      "title": "Dos detenidos por incendiar vehículos y extorsionar una familia",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGMxQUZ4Y3p2X3VoOHhrQ201S0ZzVW9ZVVVZelVVMzBRTXZaY2VoNmwyaW03ZVhyU1loQUNCMU1ISkJWVF9weU5fMUxlcGhuWXRxcVlRV2JLWFlXam5uanRERU9zTlJXd0JHWHlVWG9TbXpLUzBaeXl2MlZHaVRYbl9oLTU2bDdlZnIxR1BnbFVDcG1MbHdRa0kxQWlJREdScEdNQW1uM0RpNzdsU0x6TjByTWkxeVZ1R2hqaEJtQW1XSjBQM0J5TExDWVdKUDQ?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -149,13 +125,13 @@
       "ok": false,
       "error": "RuntimeError"
     },
-    "google_news": {
-      "ok": true,
-      "items": 3
-    },
     "direct_media": {
       "ok": true,
       "items": 0
+    },
+    "google_news": {
+      "ok": true,
+      "items": 1
     }
   },
   "refresh_seconds": 300
