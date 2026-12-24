@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T16:38:09+01:00",
+  "generated_at": "2026-12-24T21:51:33+01:00",
   "items": [
     {
-      "id": "02ea348ecf8fc04057",
+      "id": "899ac716d78983cb69",
       "type": "news",
       "severity": "info",
       "province": "Ávila",
-      "town": "Burgohondo",
-      "published": "2026-12-23T20:32:00+01:00",
-      "source": "Tribuna de Ávila",
-      "title": "Inversión para reparar los sistemas de agua en los municipios afectados por el incendio de Burgohondo",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-24T12:07:43+01:00",
+      "source": "Diario de Ávila",
+      "title": "Resumen 2026: El fuego sigue causando estragos con el mayor incendio de la historia de CyL",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdHVnTFZiQ0JkUkNUZWg2TUV2ZUZKb3JDbXN0SEVyU3RmbE9MbnlhTW1yUU1JeVZTb0tzWi1XN2VLcEVWekNnQmFPdVowTzhyTU1Rd1U3OFliSHRkeE1abEdYUW1vbGhxY1N5Ry0xU09rV19ZNEtCbmNNdUY4ck0wQUtWazdRN0xNRTJBQktFLVRnUFRwTlJLNGJxUXBhVFV2OFREZDFjaWMtM3VuUkx3dUt4M2QwWmdwdzJNaG9lVjd4aFJNSk1aQmRQYUdEcTZnRjE2S0dYdDdWMkxxMzdZ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX2Y2djBpSWFMQ0VSd0tTcmtOQW5wOTJCVkZwMWFjNlVIZ2xDNjJ6WUdCTlNGY3ZrM2o3OTRuQkVMWWYzdjdicHo4bHAxRWNCVF9SQnZHZ1Q0NC1wTFhnUTBTS3lyNURXSVBURHNHdTB4UUdsOVlIY254eFZWMHVydW80TG91X0pTMlRzcWEzTXNDVTRjdXFBV2dUS00waHcyUGhuYWI3Z1h3amxMT2V3dkxQUHZKTGhoLTlHUjV5VnVUazFhRHo3WWVSdUcwc2p2QnZDMng3anFNdw?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -125,13 +125,13 @@
       "ok": false,
       "error": "RuntimeError"
     },
-    "direct_media": {
-      "ok": true,
-      "items": 0
-    },
     "google_news": {
       "ok": true,
       "items": 1
+    },
+    "direct_media": {
+      "ok": true,
+      "items": 0
     }
   },
   "refresh_seconds": 300
