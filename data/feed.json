@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T22:36:28+01:00",
+  "generated_at": "2026-12-24T02:52:59+01:00",
   "items": [
     {
-      "id": "10e41283c21f90498e",
+      "id": "02ea348ecf8fc04057",
       "type": "news",
       "severity": "info",
       "province": "Ávila",
       "town": "Burgohondo",
-      "published": "2026-12-23T17:44:23+01:00",
+      "published": "2026-12-23T20:32:00+01:00",
       "source": "Tribuna de Ávila",
       "title": "Inversión para reparar los sistemas de agua en los municipios afectados por el incendio de Burgohondo",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
@@ -163,7 +163,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 4
+      "items": 3
     },
     "direct_media": {
       "ok": true,
