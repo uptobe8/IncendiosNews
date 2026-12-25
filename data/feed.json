@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-25T08:25:47+01:00",
+  "generated_at": "2026-12-25T16:00:10+01:00",
   "items": [
+    {
+      "id": "393b16b127316c4821",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-25T12:18:27+01:00",
+      "source": "Madrid Actual",
+      "title": "Sierra Oeste afronta la reconstrucción tras el incendio",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYmhqYU44dkJXaGhoLVpDRkhwWHl4V3FPNGZkOVJha21IcW1kOElabWFKbDBPYkJaQWhHR01vcTlyVjJoSzctVnljQ216eUhueFRPeHBxMWFiU2lNTDhoZUJQRG9MbmxDSWljeWxJWkVOQkdyM2JLV29UdTJfRGpsUEZoZ0c5UzJOUE0xdElzWHpvYUVFZ2hUTDg3dTRIT0owTm1OeHNUTVFUa1BGd01CZXhsTmJvRFU?oc=5"
+    },
     {
       "id": "3b367f474e1d370d08",
       "type": "news",
@@ -12,18 +24,6 @@
       "title": "El año más duro para la Sierra Oeste: 27.000 hectáreas quemadas tras el peor incendio y el foco puesto en reconstrucción",
       "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaXB4XzVEYmstSFRuajVOdXhnMzdnQWJoazE4VFd0dFZFMENvUHVEdGFaeEFVTEstTFFVeENwVktDa0xrdEcyMEFuOFg1NHc3WjJTWmg3M3g2YzFTb1VZYWJtd1YzUUpQb3BhQ3dxWWtKTExrcm5rVWtxZmtsUk9EeVJXOHhNZGlIS3hlaGVYMElBMU1GSmRwa1JuX3E1WHJfdFRDNENzTDhJQlVoaVJ4RXNoSlFfSE9rcDlVV05tQ2J5WG5MNGR0VnhiTjJ1WWRxRzlXX1kxWG5mMmJDbkxaMDhBWHZ0ck0w?oc=5"
-    },
-    {
-      "id": "899ac716d78983cb69",
-      "type": "news",
-      "severity": "info",
-      "province": "Ávila",
-      "town": "Provincia de Ávila",
-      "published": "2026-12-24T12:07:43+01:00",
-      "source": "Diario de Ávila",
-      "title": "Resumen 2026: El fuego sigue causando estragos con el mayor incendio de la historia de CyL",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX2Y2djBpSWFMQ0VSd0tTcmtOQW5wOTJCVkZwMWFjNlVIZ2xDNjJ6WUdCTlNGY3ZrM2o3OTRuQkVMWWYzdjdicHo4bHAxRWNCVF9SQnZHZ1Q0NC1wTFhnUTBTS3lyNURXSVBURHNHdTB4UUdsOVlIY254eFZWMHVydW80TG91X0pTMlRzcWEzTXNDVTRjdXFBV2dUS00waHcyUGhuYWI3Z1h3amxMT2V3dkxQUHZKTGhoLTlHUjV5VnVUazFhRHo3WWVSdUcwc2p2QnZDMng3anFNdw?oc=5"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -143,7 +143,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
