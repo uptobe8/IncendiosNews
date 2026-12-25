@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-25T01:56:04+01:00",
+  "generated_at": "2026-12-25T08:25:47+01:00",
   "items": [
+    {
+      "id": "3b367f474e1d370d08",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-25T08:14:51+01:00",
+      "source": "Europa Press",
+      "title": "El año más duro para la Sierra Oeste: 27.000 hectáreas quemadas tras el peor incendio y el foco puesto en reconstrucción",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaXB4XzVEYmstSFRuajVOdXhnMzdnQWJoazE4VFd0dFZFMENvUHVEdGFaeEFVTEstTFFVeENwVktDa0xrdEcyMEFuOFg1NHc3WjJTWmg3M3g2YzFTb1VZYWJtd1YzUUpQb3BhQ3dxWWtKTExrcm5rVWtxZmtsUk9EeVJXOHhNZGlIS3hlaGVYMElBMU1GSmRwa1JuX3E1WHJfdFRDNENzTDhJQlVoaVJ4RXNoSlFfSE9rcDlVV05tQ2J5WG5MNGR0VnhiTjJ1WWRxRzlXX1kxWG5mMmJDbkxaMDhBWHZ0ck0w?oc=5"
+    },
     {
       "id": "899ac716d78983cb69",
       "type": "news",
@@ -127,7 +139,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 1
+      "items": 2
     },
     "direct_media": {
       "ok": true,
