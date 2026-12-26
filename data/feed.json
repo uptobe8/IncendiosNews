@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:28:07+01:00",
+  "generated_at": "2026-12-26T07:30:32+01:00",
   "items": [
     {
       "id": "3b367f474e1d370d08",
@@ -121,13 +121,13 @@
     }
   ],
   "checks": {
-    "official": {
-      "ok": false,
-      "error": "RuntimeError"
-    },
     "google_news": {
       "ok": true,
       "items": 1
+    },
+    "official": {
+      "ok": false,
+      "error": "RuntimeError"
     },
     "direct_media": {
       "ok": true,
