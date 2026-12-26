@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:22:54+01:00",
+  "generated_at": "2026-12-26T23:12:37+01:00",
   "items": [
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -109,7 +109,7 @@
     }
   ],
   "checks": {
-    "direct_media": {
+    "google_news": {
       "ok": true,
       "items": 0
     },
@@ -117,7 +117,7 @@
       "ok": false,
       "error": "RuntimeError"
     },
-    "google_news": {
+    "direct_media": {
       "ok": true,
       "items": 0
     }
