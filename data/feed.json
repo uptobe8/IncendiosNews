@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-27T08:43:25+01:00",
+  "generated_at": "2026-12-27T15:49:21+01:00",
   "items": [
+    {
+      "id": "e6e7566a4583facad9",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-27T13:39:09+01:00",
+      "source": "Telemadrid",
+      "title": "La vuelta de Navidad arranca con algunas retenciones en carreteras de Madrid y Barcelona",
+      "summary": "Las primeras complicaciones de la operación retorno se concentran también en la A-8 en Bizkaia y la AP-7 en Castellón",
+      "url": "https://www.telemadrid.es/noticias/sociedad/vuelta-navidad-arranca-retenciones-carreteras_1_2894242.html"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -109,17 +121,17 @@
     }
   ],
   "checks": {
-    "google_news": {
-      "ok": true,
-      "items": 0
-    },
     "official": {
       "ok": false,
       "error": "RuntimeError"
     },
-    "direct_media": {
+    "google_news": {
       "ok": true,
       "items": 0
+    },
+    "direct_media": {
+      "ok": true,
+      "items": 1
     }
   },
   "refresh_seconds": 300
