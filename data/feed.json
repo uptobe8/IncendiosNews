@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-27T15:49:21+01:00",
+  "generated_at": "2026-12-27T20:14:35+01:00",
   "items": [
+    {
+      "id": "ffc4accf75d327839f",
+      "type": "news",
+      "severity": "critical",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-27T18:56:07+01:00",
+      "source": "Telemadrid",
+      "title": "Un incendio en un edificio de oficinas de la calle Montera de Madrid obliga a evacuar a diez personas",
+      "summary": "El fuego se ha originado en el cuarto de contadores de un edificio de oficinas y ha obligado a movilizar ocho dotaciones de Bomberos",
+      "url": "https://www.telemadrid.es/noticias/madrid/incendio-calle-montera-madrid-evacuados-atendidos_1_2894486.html"
+    },
+    {
+      "id": "a9e2c7b2a17e57b873",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-27T18:19:41+01:00",
+      "source": "Europa Press",
+      "title": "Tráfico fluido en las entradas a Madrid en la vuelta de Navidad aunque en aumento en la A-1, A-42, A-5 y A-6",
+      "summary": "Los accesos a la Comunidad de Madrid presentan este domingo por la tarde tráfico fluido aunque en...",
+      "url": "https://www.europapress.es/madrid/noticia-trafico-fluido-entradas-madrid-vuelta-navidad-aumento-42-20261227181941.html"
+    },
     {
       "id": "e6e7566a4583facad9",
       "type": "news",
@@ -131,7 +155,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 1
+      "items": 3
     }
   },
   "refresh_seconds": 300
