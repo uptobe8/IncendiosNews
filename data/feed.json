@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-30T22:09:55+01:00",
+  "generated_at": "2026-12-31T02:42:14+01:00",
   "items": [
+    {
+      "id": "9c64ab6c1fdeda7953",
+      "type": "news",
+      "severity": "info",
+      "province": "Madrid",
+      "town": "Comunidad de Madrid",
+      "published": "2026-12-30T23:51:30+01:00",
+      "source": "El Mundo",
+      "title": "Del Papa, Bad Bunny y la Fórmula 1 a Maricarmen: un año de estrellas, incendios y 'revoluciones' en Madrid",
+      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByeDZ2MVBpLS1TRTVpelg1a3QxZFVKN2VMa2dTR0JZYmh6c1lzUjRtc2JQcmNadmlaQktveUk3MFVsM1lCaU9sNlczMktJVUt2b1pva3ZZeWktNUZJZ2k1V2lUTzlxYmFmNms1YldTb1lPUHlLZjdjdktR0gF6QVVfeXFMT3RCeGVvOHBpWFJYcFUzY3hNdzA1WVk5d0k5Nmt6aXZYTmg1bmtjTE44N0tIX2dHSjR3eXEzWlpKLW11alJYa2tOOE9vRlZvTGNycXZlaVp0LWtZb1oxdnVfd1NLOEtlbF9rQUREcTY3c0ppTlRQcDRNX3c?oc=5"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -115,7 +127,7 @@
     },
     "google_news": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "direct_media": {
       "ok": true,
