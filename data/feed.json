@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T23:18:06+01:00",
+  "generated_at": "2027-01-01T03:53:41+01:00",
   "items": [
     {
-      "id": "9c64ab6c1fdeda7953",
+      "id": "36ade6d9f6faaa25e0",
       "type": "news",
       "severity": "info",
-      "province": "Madrid",
-      "town": "Comunidad de Madrid",
-      "published": "2026-12-30T23:51:30+01:00",
-      "source": "El Mundo",
-      "title": "Del Papa, Bad Bunny y la Fórmula 1 a Maricarmen: un año de estrellas, incendios y 'revoluciones' en Madrid",
-      "summary": "Abre la fuente para consultar el contenido completo y la actualización publicada por el medio.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByeDZ2MVBpLS1TRTVpelg1a3QxZFVKN2VMa2dTR0JZYmh6c1lzUjRtc2JQcmNadmlaQktveUk3MFVsM1lCaU9sNlczMktJVUt2b1pva3ZZeWktNUZJZ2k1V2lUTzlxYmFmNms1YldTb1lPUHlLZjdjdktR0gF6QVVfeXFMT3RCeGVvOHBpWFJYcFUzY3hNdzA1WVk5d0k5Nmt6aXZYTmg1bmtjTE44N0tIX2dHSjR3eXEzWlpKLW11alJYa2tOOE9vRlZvTGNycXZlaVp0LWtZb1oxdnVfd1NLOEtlbF9rQUREcTY3c0ppTlRQcDRNX3c?oc=5"
+      "province": "Ávila",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-31T13:26:51+01:00",
+      "source": "Europa Press",
+      "title": "La Junta prevé invertir 5,75 millones en mejorar la carretera AV-933 entre Muñana (Ávila) y la N-502",
+      "summary": "La Junta ha avanzado en la actualización del proyecto de mejora de la carretera AV-933, entre Muñana...",
+      "url": "https://www.europapress.es/castilla-y-leon/noticia-junta-preve-invertir-575-millones-mejorar-carretera-av-933-munana-avila-502-20261231132651.html"
     },
     {
       "id": "tm-valdemaqueda-2707-1633",
@@ -127,11 +127,11 @@
     },
     "google_news": {
       "ok": true,
-      "items": 1
+      "items": 0
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
