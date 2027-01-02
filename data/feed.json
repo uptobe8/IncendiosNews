@@ -1,6 +1,18 @@
 {
-  "generated_at": "2027-01-02T01:00:07+01:00",
+  "generated_at": "2027-01-02T06:51:33+01:00",
   "items": [
+    {
+      "id": "36ade6d9f6faaa25e0",
+      "type": "news",
+      "severity": "info",
+      "province": "Ávila",
+      "town": "Provincia de Ávila",
+      "published": "2026-12-31T13:26:51+01:00",
+      "source": "Europa Press",
+      "title": "La Junta prevé invertir 5,75 millones en mejorar la carretera AV-933 entre Muñana (Ávila) y la N-502",
+      "summary": "La Junta ha avanzado en la actualización del proyecto de mejora de la carretera AV-933, entre Muñana...",
+      "url": "https://www.europapress.es/castilla-y-leon/noticia-junta-preve-invertir-575-millones-mejorar-carretera-av-933-munana-avila-502-20261231132651.html"
+    },
     {
       "id": "tm-valdemaqueda-2707-1633",
       "type": "news",
@@ -119,7 +131,7 @@
     },
     "direct_media": {
       "ok": true,
-      "items": 0
+      "items": 1
     }
   },
   "refresh_seconds": 300
